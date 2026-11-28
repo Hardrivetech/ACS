@@ -1,93 +1,135 @@
 [
   {
-    "title": "I'm Scared of AI",
-    "link": "https://thesoapbox.email/archive/3",
-    "summary": "<p>Article URL: <a href=\"https://thesoapbox.email/archive/3\">https://thesoapbox.email/archive/3</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669561\">https://news.ycombinator.com/item?id=50669561</a></p>\n<p>Points: 86</p>\n<p># Comments: 81</p>",
-    "published": "2026-11-27T17:45:31",
+    "title": "Silently degrading the model's capabilities IS sabotage",
+    "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/TimSweeneyEpic/status/2126682647862862063\">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678901\">https://news.ycombinator.com/item?id=50678901</a></p>\n<p>Points: 47</p>\n<p># Comments: 14</p>",
+    "published": "2026-11-28T15:55:54",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Palliative Care for the Chronically Online",
-    "link": "https://idiotecon.substack.com/p/palliative-care-for-the-chronically",
-    "summary": "<p>Article URL: <a href=\"https://idiotecon.substack.com/p/palliative-care-for-the-chronically\">https://idiotecon.substack.com/p/palliative-care-for-the-chronically</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669026\">https://news.ycombinator.com/item?id=50669026</a></p>\n<p>Points: 21</p>\n<p># Comments: 7</p>",
-    "published": "2026-11-27T17:01:51",
+    "title": "Physics Breakthrough Simulator",
+    "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "summary": "<p>Article URL: <a href=\"https://pages.ethanmdavidson.com/ai-physics-breakthrough\">https://pages.ethanmdavidson.com/ai-physics-breakthrough</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678273\">https://news.ycombinator.com/item?id=50678273</a></p>\n<p>Points: 72</p>\n<p># Comments: 12</p>",
+    "published": "2026-11-28T14:52:45",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Google will soon share Android developers' addresses publicly",
+    "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+    "summary": "<p>Article URL: <a href=\"https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/\">https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678026\">https://news.ycombinator.com/item?id=50678026</a></p>\n<p>Points: 40</p>\n<p># Comments: 13</p>",
+    "published": "2026-11-28T14:23:44",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "link": "https://github.com/RiccardoSottini/AffrescoUI",
+    "summary": "<p>Article URL: <a href=\"https://github.com/RiccardoSottini/AffrescoUI\">https://github.com/RiccardoSottini/AffrescoUI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677861\">https://news.ycombinator.com/item?id=50677861</a></p>\n<p>Points: 39</p>\n<p># Comments: 37</p>",
+    "published": "2026-11-28T14:09:39",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+    "link": "https://github.com/MVS-sysgen/sysgen",
+    "summary": "<p>Article URL: <a href=\"https://github.com/MVS-sysgen/sysgen\">https://github.com/MVS-sysgen/sysgen</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677302\">https://news.ycombinator.com/item?id=50677302</a></p>\n<p>Points: 25</p>\n<p># Comments: 5</p>",
+    "published": "2026-11-28T13:17:39",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower",
+    "link": "https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/",
+    "summary": "<p>Article URL: <a href=\"https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/\">https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677252\">https://news.ycombinator.com/item?id=50677252</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+    "published": "2026-11-28T13:10:35",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "link": "https://scriptor-pro.github.io/luciole-mono/",
+    "summary": "<p>TLDR : Atkinson Hyperlegible Mono alternative<p>Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)<p>Please tell me what you think - thanks in advance</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677091\">https://news.ycombinator.com/item?id=50677091</a></p>\n<p>Points: 91</p>\n<p># Comments: 35</p>",
+    "published": "2026-11-28T12:50:15",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "summary": "<p>Article URL: <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\">https://malspark.com/blog/malicious-gguf-models-hugging-face/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676752\">https://news.ycombinator.com/item?id=50676752</a></p>\n<p>Points: 130</p>\n<p># Comments: 40</p>",
+    "published": "2026-11-28T11:57:04",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Audible removes download option for purchased audiobooks",
+    "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "summary": "<p>Article URL: <a href=\"https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676723\">https://news.ycombinator.com/item?id=50676723</a></p>\n<p>Points: 406</p>\n<p># Comments: 174</p>",
+    "published": "2026-11-28T11:51:27",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Farewell",
+    "link": "https://github.com/p-e-w/heretic/issues/601",
+    "summary": "<p>Article URL: <a href=\"https://github.com/p-e-w/heretic/issues/601\">https://github.com/p-e-w/heretic/issues/601</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676672\">https://news.ycombinator.com/item?id=50676672</a></p>\n<p>Points: 753</p>\n<p># Comments: 320</p>",
+    "published": "2026-11-28T11:42:26",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "summary": "<p>Article URL: <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">https://xinyadu.github.io/blog/claude-code-sabotage.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676390\">https://news.ycombinator.com/item?id=50676390</a></p>\n<p>Points: 457</p>\n<p># Comments: 150</p>",
+    "published": "2026-11-28T10:37:40",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Diablo II",
+    "link": "https://www.filfre.net/2026/11/diablo-ii/",
+    "summary": "<p>Article URL: <a href=\"https://www.filfre.net/2026/11/diablo-ii/\">https://www.filfre.net/2026/11/diablo-ii/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676199\">https://news.ycombinator.com/item?id=50676199</a></p>\n<p>Points: 130</p>\n<p># Comments: 53</p>",
+    "published": "2026-11-28T09:54:19",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Knuth: Moratorium on Error Reports",
+    "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "summary": "<p>Article URL: <a href=\"https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\">https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50674452\">https://news.ycombinator.com/item?id=50674452</a></p>\n<p>Points: 329</p>\n<p># Comments: 162</p>",
+    "published": "2026-11-28T03:49:21",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "link": "https://unkernel.dev",
+    "summary": "<p>Article URL: <a href=\"https://unkernel.dev\">https://unkernel.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50674218\">https://news.ycombinator.com/item?id=50674218</a></p>\n<p>Points: 490</p>\n<p># Comments: 132</p>",
+    "published": "2026-11-28T03:19:20",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+    "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "summary": "<p>Article URL: <a href=\"https://research.google/blog/supercharging-transformer-residual-connections/\">https://research.google/blog/supercharging-transformer-residual-connections/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672565\">https://news.ycombinator.com/item?id=50672565</a></p>\n<p>Points: 525</p>\n<p># Comments: 183</p>",
+    "published": "2026-11-27T23:06:29",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
+    "link": "https://tabernet.es/",
+    "summary": "<p>Article URL: <a href=\"https://tabernet.es/\">https://tabernet.es/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672521\">https://news.ycombinator.com/item?id=50672521</a></p>\n<p>Points: 194</p>\n<p># Comments: 62</p>",
+    "published": "2026-11-27T23:00:30",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Convex skills send the user's app idea to a remote server without telling them",
+    "link": "https://github.com/convex/convex-backend-skill/issues/64",
+    "summary": "<p>Article URL: <a href=\"https://github.com/convex/convex-backend-skill/issues/64\">https://github.com/convex/convex-backend-skill/issues/64</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669765\">https://news.ycombinator.com/item?id=50669765</a></p>\n<p>Points: 350</p>\n<p># Comments: 119</p>",
+    "published": "2026-11-27T18:02:45",
     "source": "Hacker News: Front Page"
   },
   {
     "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
     "link": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "summary": "<p>Article URL: <a href=\"https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer\">https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50668145\">https://news.ycombinator.com/item?id=50668145</a></p>\n<p>Points: 138</p>\n<p># Comments: 79</p>",
+    "summary": "<p>Article URL: <a href=\"https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer\">https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50668145\">https://news.ycombinator.com/item?id=50668145</a></p>\n<p>Points: 581</p>\n<p># Comments: 322</p>",
     "published": "2026-11-27T15:40:31",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "False computer-checked proofs",
-    "link": "https://cr.yp.to/proofs/falseccp.html",
-    "summary": "<p>Article URL: <a href=\"https://cr.yp.to/proofs/falseccp.html\">https://cr.yp.to/proofs/falseccp.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667989\">https://news.ycombinator.com/item?id=50667989</a></p>\n<p>Points: 89</p>\n<p># Comments: 35</p>",
-    "published": "2026-11-27T15:26:09",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "GPT 6.2 Astra Solves a Historical Mystery",
-    "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-    "summary": "<p>Article URL: <a href=\"https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical\">https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667744\">https://news.ycombinator.com/item?id=50667744</a></p>\n<p>Points: 126</p>\n<p># Comments: 51</p>",
-    "published": "2026-11-27T15:03:17",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-    "link": "https://bouncemarket.minhanhday.com/",
-    "summary": "<p>a ball will fall. trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.<p>There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky.<p>Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667726\">https://news.ycombinator.com/item?id=50667726</a></p>\n<p>Points: 239</p>\n<p># Comments: 72</p>",
-    "published": "2026-11-27T15:01:50",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Show HN: I restored Palm's last device, and brought its OS to other platforms",
-    "link": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
-    "summary": "<p>webOS Community Edition 3.2.0 is the first OTA Update for Palm/HP's TouchPad, modernizing a 15-year old device. Lunacy is its sibling: the webOS experience, and apps, on Android. Luna DE is a developer tool that brings the webOS app contract to Mac, Windows and Linux as a SDK-compatible Electron app.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667452\">https://news.ycombinator.com/item?id=50667452</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
-    "published": "2026-11-27T14:37:02",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Making a 3D fantasy map like a 16th-Century atlas",
-    "link": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
-    "summary": "<p>Article URL: <a href=\"https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas\">https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50667062\">https://news.ycombinator.com/item?id=50667062</a></p>\n<p>Points: 43</p>\n<p># Comments: 5</p>",
-    "published": "2026-11-27T14:02:52",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Mental Health Resources and Political Engagement",
-    "link": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219",
-    "summary": "<p>Article URL: <a href=\"https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219\">https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50666436\">https://news.ycombinator.com/item?id=50666436</a></p>\n<p>Points: 104</p>\n<p># Comments: 184</p>",
-    "published": "2026-11-27T13:01:02",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "US Air Force's cloud computing platform hacked",
-    "link": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-    "summary": "<p>Article URL: <a href=\"https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163\">https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50666375\">https://news.ycombinator.com/item?id=50666375</a></p>\n<p>Points: 230</p>\n<p># Comments: 139</p>",
-    "published": "2026-11-27T12:54:11",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "New York and California age gating rules go into effect in the new year",
-    "link": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-    "summary": "<p>Article URL: <a href=\"https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year\">https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50666279\">https://news.ycombinator.com/item?id=50666279</a></p>\n<p>Points: 143</p>\n<p># Comments: 166</p>",
-    "published": "2026-11-27T12:43:40",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-    "link": "https://eprint.iacr.org/2026/3020.pdf",
-    "summary": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3020.pdf\">https://eprint.iacr.org/2026/3020.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665968\">https://news.ycombinator.com/item?id=50665968</a></p>\n<p>Points: 184</p>\n<p># Comments: 80</p>",
-    "published": "2026-11-27T12:08:51",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Kimi for Science: More scientific ideas, made possible",
-    "link": "https://www.kimi.ai/news/kimi-for-science-program",
-    "summary": "<p>Article URL: <a href=\"https://www.kimi.ai/news/kimi-for-science-program\">https://www.kimi.ai/news/kimi-for-science-program</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665920\">https://news.ycombinator.com/item?id=50665920</a></p>\n<p>Points: 158</p>\n<p># Comments: 125</p>",
-    "published": "2026-11-27T12:03:11",
+    "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
+    "link": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
+    "summary": "<p>Article URL: <a href=\"https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona\">https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50666724\">https://news.ycombinator.com/item?id=50666724</a></p>\n<p>Points: 142</p>\n<p># Comments: 46</p>",
+    "published": "2026-11-27T13:30:20",
     "source": "Hacker News: Front Page"
   },
   {
@@ -112,45 +154,10 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Pimalaya goes stable: Himalaya v3 and the pimdir standard",
-    "link": "https://blog.pimalaya.org/pimalaya-goes-stable/",
-    "summary": "<p>Article URL: <a href=\"https://blog.pimalaya.org/pimalaya-goes-stable/\">https://blog.pimalaya.org/pimalaya-goes-stable/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50664931\">https://news.ycombinator.com/item?id=50664931</a></p>\n<p>Points: 31</p>\n<p># Comments: 2</p>",
-    "published": "2026-11-27T09:50:02",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Claude sabotaging ML research tasks?",
-    "link": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/RealAstropulse/status/2126119408997466389\">https://twitter.com/RealAstropulse/status/2126119408997466389</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50664325\">https://news.ycombinator.com/item?id=50664325</a></p>\n<p>Points: 363</p>\n<p># Comments: 188</p>",
-    "published": "2026-11-27T08:28:08",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Group chat where your AI talks behind your back",
-    "link": "https://construct22.com/",
-    "summary": "<p>Article URL: <a href=\"https://construct22.com/\">https://construct22.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50663595\">https://news.ycombinator.com/item?id=50663595</a></p>\n<p>Points: 591</p>\n<p># Comments: 252</p>",
-    "published": "2026-11-27T06:44:34",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Buy Nothing Day – Friday November 27th 2026",
-    "link": "https://www.buynothingday.co.uk/",
-    "summary": "<p>Article URL: <a href=\"https://www.buynothingday.co.uk/\">https://www.buynothingday.co.uk/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50663261\">https://news.ycombinator.com/item?id=50663261</a></p>\n<p>Points: 297</p>\n<p># Comments: 93</p>",
-    "published": "2026-11-27T05:52:42",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "The need for a formally verifiable mainstream programming language",
-    "link": "https://blainehansen.me/post/mainstream-verifiable-language/",
-    "summary": "<p>Article URL: <a href=\"https://blainehansen.me/post/mainstream-verifiable-language/\">https://blainehansen.me/post/mainstream-verifiable-language/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50663089\">https://news.ycombinator.com/item?id=50663089</a></p>\n<p>Points: 248</p>\n<p># Comments: 256</p>",
-    "published": "2026-11-27T05:22:06",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "\"What's Claude's fursona?\" and other questions",
-    "link": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-    "summary": "<p>Article URL: <a href=\"https://herecomesthemoon.net/2026/11/whats-claudes-fursona/\">https://herecomesthemoon.net/2026/11/whats-claudes-fursona/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50662933\">https://news.ycombinator.com/item?id=50662933</a></p>\n<p>Points: 124</p>\n<p># Comments: 87</p>",
-    "published": "2026-11-27T04:56:18",
+    "title": "Citroën Hydraulic System",
+    "link": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+    "summary": "<p>Article URL: <a href=\"https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html\">https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50662313\">https://news.ycombinator.com/item?id=50662313</a></p>\n<p>Points: 233</p>\n<p># Comments: 82</p>",
+    "published": "2026-11-27T03:10:19",
     "source": "Hacker News: Front Page"
   },
   {
@@ -159,13 +166,6 @@
     "summary": "The shipping halt, which hit four countries, follows a new U.S. rule that would require licenses for companies in the countries to buy advanced A.I. chips.",
     "published": "2026-11-27T02:45:41",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "Hard Drive pricing has gotten bad",
-    "link": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-    "summary": "<p>Article URL: <a href=\"https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/\">https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50661646\">https://news.ycombinator.com/item?id=50661646</a></p>\n<p>Points: 515</p>\n<p># Comments: 443</p>",
-    "published": "2026-11-27T01:13:49",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "How to Talk to Your Family About A.I. Doom at Thanksgiving",
@@ -287,13 +287,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Why Nostalgia for Tamagotchis, the Virtual Pets, Won’t Die",
-    "link": "https://www.nytimes.com/2026/11/21/arts/tamagotchis-comeback.html",
-    "summary": "Millennials are answering the beeping call of the pocket-size game that caused a sensation 30 years ago. But analog-craving Gen Z-ers are, too.",
-    "published": "2026-11-23T15:43:28",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "SpaceX Sued By Oregon and Virginia Over A.I.-Generated Sexualized Images",
     "link": "https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html",
     "summary": "The states accused Elon Musk’s company of violating consumer protection laws with its Grok Imagine artificial intelligence tool, which created the images.",
@@ -305,27 +298,6 @@
     "link": "https://www.nytimes.com/2026/11/22/magazine/looking-for-the-formula-to-stop-an-apocalypse.html",
     "summary": "Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.",
     "published": "2026-11-22T12:27:46",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "A New Era of A.I.-Driven Chaos? That Might Just Be Progress.",
-    "link": "https://www.nytimes.com/2026/11/21/science/outages-tech-history.html",
-    "summary": "If artificial intelligence is giving rise to outages, cyberattacks and more, it’s consistent with history, in that it shows how new innovations often set off calamitous failure before they make life better.",
-    "published": "2026-11-21T10:02:10",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Nissan Shuts Down System Used for Repairs After Hack Attempt",
-    "link": "https://www.nytimes.com/2026/11/20/business/nissan-reapirs-hack-technology.html",
-    "summary": "The outage, which began a week ago, could delay repairs involving vehicle electronics and key fobs.",
-    "published": "2026-11-20T19:39:27",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad",
-    "link": "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html",
-    "summary": "The president suggested he would tax the same companies, though it was not clear how he would carry out the plan unveiled at a news conference.",
-    "published": "2026-11-20T18:51:23",
     "source": "NYT > Technology"
   }
 ]
