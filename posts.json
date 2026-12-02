@@ -1,101 +1,206 @@
 [
   {
-    "title": "Behringer shuts down its German development center after 37 Years",
-    "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-    "summary": "<p>Article URL: <a href=\"https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html\">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50705876\">https://news.ycombinator.com/item?id=50705876</a></p>\n<p>Points: 109</p>\n<p># Comments: 40</p>",
-    "published": "2026-11-30T20:35:08",
+    "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+    "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+    "summary": "A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.",
+    "published": "2026-12-02T05:22:51",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Show HN: Open-Source Tour of Python",
+    "link": "https://tourofpython.dev",
+    "summary": "<p>Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724857\">https://news.ycombinator.com/item?id=50724857</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-02T04:05:03",
     "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Cognitive Surrender – Addyosmani.com",
+    "link": "https://addyosmani.com/blog/cognitive-surrender/",
+    "summary": "<p>Article URL: <a href=\"https://addyosmani.com/blog/cognitive-surrender/\">https://addyosmani.com/blog/cognitive-surrender/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724820\">https://news.ycombinator.com/item?id=50724820</a></p>\n<p>Points: 33</p>\n<p># Comments: 11</p>",
+    "published": "2026-12-02T03:58:22",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+    "link": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+    "summary": "Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.",
+    "published": "2026-12-02T03:52:13",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "TinyGo 0.45.0 Released",
+    "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "summary": "<p>Article URL: <a href=\"https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724771\">https://news.ycombinator.com/item?id=50724771</a></p>\n<p>Points: 64</p>\n<p># Comments: 5</p>",
+    "published": "2026-12-02T03:49:59",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+    "link": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+    "summary": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+    "published": "2026-12-02T03:01:52",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "OpenMono: The open-source mono font",
+    "link": "https://openmono.com/",
+    "summary": "<p>Article URL: <a href=\"https://openmono.com/\">https://openmono.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724381\">https://news.ycombinator.com/item?id=50724381</a></p>\n<p>Points: 81</p>\n<p># Comments: 25</p>",
+    "published": "2026-12-02T02:50:06",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+    "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "summary": "A.I. agents bought about $20 million of items for their human owners over the busiest shopping week of the year, according to new data.",
+    "published": "2026-12-02T02:45:54",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Repository Is Maintained by the New Official Heretic Community",
+    "link": "https://github.com/Vinay-Umrethe/heretic",
+    "summary": "<p>Article URL: <a href=\"https://github.com/Vinay-Umrethe/heretic\">https://github.com/Vinay-Umrethe/heretic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724245\">https://news.ycombinator.com/item?id=50724245</a></p>\n<p>Points: 103</p>\n<p># Comments: 12</p>",
+    "published": "2026-12-02T02:30:49",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "summary": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724017\">https://news.ycombinator.com/item?id=50724017</a></p>\n<p>Points: 95</p>\n<p># Comments: 57</p>",
+    "published": "2026-12-02T01:56:11",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+    "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+    "summary": "<p>Article URL: <a href=\"https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/\">https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50723511\">https://news.ycombinator.com/item?id=50723511</a></p>\n<p>Points: 202</p>\n<p># Comments: 139</p>",
+    "published": "2026-12-02T00:52:21",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+    "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+    "summary": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.",
+    "published": "2026-12-02T00:50:42",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Finding your ISP router's credentials",
+    "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "summary": "<p>Article URL: <a href=\"https://xetera.dev/article/finding-your-isp-routers-credentials\">https://xetera.dev/article/finding-your-isp-routers-credentials</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50723105\">https://news.ycombinator.com/item?id=50723105</a></p>\n<p>Points: 58</p>\n<p># Comments: 26</p>",
+    "published": "2026-12-02T00:08:29",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Warren Buffett has died",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "summary": "<p><a href=\"https://berkshirehathaway.com/dec0126.pdf\" rel=\"nofollow\">https://berkshirehathaway.com/dec0126.pdf</a><p><a href=\"https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676\" rel=\"nofollow\">https://www.nbcnews.com/business/business-news/warren-buffet...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50722317\">https://news.ycombinator.com/item?id=50722317</a></p>\n<p>Points: 1543</p>\n<p># Comments: 587</p>",
+    "published": "2026-12-01T23:04:12",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+    "link": "https://www.microcontroland.org/en/projet.html",
+    "summary": "<p>Article URL: <a href=\"https://www.microcontroland.org/en/projet.html\">https://www.microcontroland.org/en/projet.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50721509\">https://news.ycombinator.com/item?id=50721509</a></p>\n<p>Points: 29</p>\n<p># Comments: 2</p>",
+    "published": "2026-12-01T21:47:47",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+    "link": "https://caveman.so/news/introducing-caveling-2-mini",
+    "summary": "<p>Article URL: <a href=\"https://caveman.so/news/introducing-caveling-2-mini\">https://caveman.so/news/introducing-caveling-2-mini</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50721160\">https://news.ycombinator.com/item?id=50721160</a></p>\n<p>Points: 113</p>\n<p># Comments: 14</p>",
+    "published": "2026-12-01T21:20:01",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The cost of a story, and how it’s gone since we removed the paywall",
+    "link": "https://www.sltrib.com/annual-report-2026/",
+    "summary": "<p>Article URL: <a href=\"https://www.sltrib.com/annual-report-2026/\">https://www.sltrib.com/annual-report-2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50721097\">https://news.ycombinator.com/item?id=50721097</a></p>\n<p>Points: 102</p>\n<p># Comments: 34</p>",
+    "published": "2026-12-01T21:14:21",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+    "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "summary": "<p><a href=\"https://2k.com/games/borderlands/news/borderlands-science/\" rel=\"nofollow\">https://2k.com/games/borderlands/news/borderlands-science/</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50720734\">https://news.ycombinator.com/item?id=50720734</a></p>\n<p>Points: 214</p>\n<p># Comments: 72</p>",
+    "published": "2026-12-01T20:39:45",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+    "link": "https://spectrum.ieee.org/sram-memory-z2ram",
+    "summary": "<p>Article URL: <a href=\"https://spectrum.ieee.org/sram-memory-z2ram\">https://spectrum.ieee.org/sram-memory-z2ram</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50720630\">https://news.ycombinator.com/item?id=50720630</a></p>\n<p>Points: 102</p>\n<p># Comments: 32</p>",
+    "published": "2026-12-01T20:30:45",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "ATProto's private data protocol is now in beta",
+    "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "summary": "<p>Article URL: <a href=\"https://atproto.com/blog/the-spaces-public-beta-is-now-live\">https://atproto.com/blog/the-spaces-public-beta-is-now-live</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50719485\">https://news.ycombinator.com/item?id=50719485</a></p>\n<p>Points: 292</p>\n<p># Comments: 126</p>",
+    "published": "2026-12-01T19:07:37",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "summary": "<p><a href=\"https://x.com/drmichaellevin/status/2097681695856058801\" rel=\"nofollow\">https://x.com/drmichaellevin/status/2097681695856058801</a><p><a href=\"https://www.mdpi.com/2409-9287/11/5/161\" rel=\"nofollow\">https://www.mdpi.com/2409-9287/11/5/161</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50718594\">https://news.ycombinator.com/item?id=50718594</a></p>\n<p>Points: 160</p>\n<p># Comments: 93</p>",
+    "published": "2026-12-01T18:05:55",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "link": "https://www.aboutamazon.com/amazon-ergo",
+    "summary": "<p><a href=\"https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\" rel=\"nofollow\">https://techcrunch.com/2026/12/01/amazon-releases-its-first-...</a><p><a href=\"https://huggingface.co/Amazon-FMR/Ergo\" rel=\"nofollow\">https://huggingface.co/Amazon-FMR/Ergo</a>, <a href=\"https://huggingface.co/collections/Amazon-FMR/amazon-ergo\" rel=\"nofollow\">https://huggingface.co/collections/Amazon-FMR/amazon-ergo</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50718402\">https://news.ycombinator.com/item?id=50718402</a></p>\n<p>Points: 1271</p>\n<p># Comments: 514</p>",
+    "published": "2026-12-01T17:52:30",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+    "link": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+    "summary": "The U.S. automaker has been selling fewer cars in Europe as Chinese brands expand by offering more affordable electric and hybrid vehicles.",
+    "published": "2026-12-01T17:41:01",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50717614\">https://news.ycombinator.com/item?id=50717614</a></p>\n<p>Points: 217</p>\n<p># Comments: 64</p>",
+    "published": "2026-12-01T17:06:27",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "link": "https://astral.sh/blog/ty-1.0",
+    "summary": "<p>Article URL: <a href=\"https://astral.sh/blog/ty-1.0\">https://astral.sh/blog/ty-1.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50717444\">https://news.ycombinator.com/item?id=50717444</a></p>\n<p>Points: 532</p>\n<p># Comments: 125</p>",
+    "published": "2026-12-01T16:55:20",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+    "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+    "summary": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+    "published": "2026-12-01T16:47:02",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "summary": "<p>Article URL: <a href=\"https://www.requesty.ai/blog/claude-5-minute-prompt-cache\">https://www.requesty.ai/blog/claude-5-minute-prompt-cache</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50717029\">https://news.ycombinator.com/item?id=50717029</a></p>\n<p>Points: 370</p>\n<p># Comments: 167</p>",
+    "published": "2026-12-01T16:27:59",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+    "link": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+    "summary": "A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.",
+    "published": "2026-12-01T10:03:57",
+    "source": "NYT > Technology"
   },
   {
     "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
     "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
     "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
-    "published": "2026-11-30T20:04:36",
+    "published": "2026-11-30T22:12:39",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "CrowdGPT – A Collaboratively Trained AI",
-    "link": "https://www.crowdgpt.net/",
-    "summary": "<p>Article URL: <a href=\"https://www.crowdgpt.net/\">https://www.crowdgpt.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50705136\">https://news.ycombinator.com/item?id=50705136</a></p>\n<p>Points: 88</p>\n<p># Comments: 37</p>",
-    "published": "2026-11-30T19:48:01",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-    "link": "https://scottaaronson.blog/?p=10405",
-    "summary": "<p>Article URL: <a href=\"https://scottaaronson.blog/?p=10405\">https://scottaaronson.blog/?p=10405</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50704958\">https://news.ycombinator.com/item?id=50704958</a></p>\n<p>Points: 68</p>\n<p># Comments: 12</p>",
-    "published": "2026-11-30T19:38:04",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-    "link": "https://devicedaw.github.io/",
-    "summary": "<p>Article URL: <a href=\"https://devicedaw.github.io/\">https://devicedaw.github.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50704595\">https://news.ycombinator.com/item?id=50704595</a></p>\n<p>Points: 34</p>\n<p># Comments: 7</p>",
-    "published": "2026-11-30T19:18:14",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-    "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/\">https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50704546\">https://news.ycombinator.com/item?id=50704546</a></p>\n<p>Points: 228</p>\n<p># Comments: 72</p>",
-    "published": "2026-11-30T19:15:22",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-    "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-    "summary": "<p>Article URL: <a href=\"https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da\">https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50704184\">https://news.ycombinator.com/item?id=50704184</a></p>\n<p>Points: 86</p>\n<p># Comments: 44</p>",
-    "published": "2026-11-30T18:56:37",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "A 5090 has more transistors than existed on the planet in 1972",
-    "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-    "summary": "<p>Article URL: <a href=\"https://piyh.github.io/transistor-history-vs-flagship-devices/\">https://piyh.github.io/transistor-history-vs-flagship-devices/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50703799\">https://news.ycombinator.com/item?id=50703799</a></p>\n<p>Points: 239</p>\n<p># Comments: 102</p>",
-    "published": "2026-11-30T18:28:15",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-    "link": "https://twitter.com/andrewjscott/status/2127358922671497266",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/andrewjscott/status/2127358922671497266\">https://twitter.com/andrewjscott/status/2127358922671497266</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50703573\">https://news.ycombinator.com/item?id=50703573</a></p>\n<p>Points: 145</p>\n<p># Comments: 70</p>",
-    "published": "2026-11-30T18:13:02",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-    "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-    "summary": "<p>Article URL: <a href=\"https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/\">https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50703563\">https://news.ycombinator.com/item?id=50703563</a></p>\n<p>Points: 141</p>\n<p># Comments: 113</p>",
-    "published": "2026-11-30T18:11:45",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
-    "link": "https://github.com/maam00/fujikit",
-    "summary": "<p>Article URL: <a href=\"https://github.com/maam00/fujikit\">https://github.com/maam00/fujikit</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50703504\">https://news.ycombinator.com/item?id=50703504</a></p>\n<p>Points: 44</p>\n<p># Comments: 6</p>",
-    "published": "2026-11-30T18:08:05",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Compare AI models side by side in a spreadsheet format",
-    "link": "https://gentable.ai/",
-    "summary": "<p>Article URL: <a href=\"https://gentable.ai/\">https://gentable.ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50703208\">https://news.ycombinator.com/item?id=50703208</a></p>\n<p>Points: 37</p>\n<p># Comments: 11</p>",
-    "published": "2026-11-30T17:47:14",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "How we got RCE in ARTEX",
-    "link": "https://baldur.dk/blog/artex-go-hack-yourself/",
-    "summary": "<p>Article URL: <a href=\"https://baldur.dk/blog/artex-go-hack-yourself/\">https://baldur.dk/blog/artex-go-hack-yourself/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50702913\">https://news.ycombinator.com/item?id=50702913</a></p>\n<p>Points: 65</p>\n<p># Comments: 10</p>",
-    "published": "2026-11-30T17:30:06",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "A Visual Guide to Agent Harnesses",
-    "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-    "summary": "<p>Article URL: <a href=\"https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses\">https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50702171\">https://news.ycombinator.com/item?id=50702171</a></p>\n<p>Points: 103</p>\n<p># Comments: 13</p>",
-    "published": "2026-11-30T16:45:17",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
@@ -105,60 +210,11 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-    "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "summary": "<p>Article URL: <a href=\"https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud\">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50701430\">https://news.ycombinator.com/item?id=50701430</a></p>\n<p>Points: 119</p>\n<p># Comments: 49</p>",
-    "published": "2026-11-30T15:52:05",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Cryptanalytic result from Anthropic: paper title leaked",
-    "link": "https://twitter.com/justalexoki/status/2127397764250456277",
-    "summary": "<p>See also \n<a href=\"https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https://www.theguardian.com/technology/2026/nov/30/anthropic...</a><p><a href=\"https://scottaaronson.blog/?p=10405\" rel=\"nofollow\">https://scottaaronson.blog/?p=10405</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50701252\">https://news.ycombinator.com/item?id=50701252</a></p>\n<p>Points: 385</p>\n<p># Comments: 508</p>",
-    "published": "2026-11-30T15:41:36",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
-    "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
-    "summary": "<p>Article URL: <a href=\"https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html\">https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50701050\">https://news.ycombinator.com/item?id=50701050</a></p>\n<p>Points: 219</p>\n<p># Comments: 136</p>",
-    "published": "2026-11-30T15:30:16",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "Why A.I. Is Pitting Schools Against Google",
     "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
     "summary": "A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.",
     "published": "2026-11-30T15:11:32",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "The TV Mahjong Game: Straight and to the Point",
-    "link": "https://nicole.express/2026/girlfriend-mode-activated.html",
-    "summary": "<p>Article URL: <a href=\"https://nicole.express/2026/girlfriend-mode-activated.html\">https://nicole.express/2026/girlfriend-mode-activated.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50700773\">https://news.ycombinator.com/item?id=50700773</a></p>\n<p>Points: 55</p>\n<p># Comments: 5</p>",
-    "published": "2026-11-30T15:06:39",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "We Must Pace the Frontier, Part 2",
-    "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "summary": "<p><a href=\"https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50699609\">https://news.ycombinator.com/item?id=50699609</a></p>\n<p>Points: 247</p>\n<p># Comments: 448</p>",
-    "published": "2026-11-30T13:35:52",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-    "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-    "summary": "<p>Article URL: <a href=\"https://www.cdn77.com/blog/debugging-nginx-linux-contribution\">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50699391\">https://news.ycombinator.com/item?id=50699391</a></p>\n<p>Points: 266</p>\n<p># Comments: 27</p>",
-    "published": "2026-11-30T13:15:32",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-    "link": "https://weights-as-code.pages.dev/",
-    "summary": "<p>Article URL: <a href=\"https://weights-as-code.pages.dev/\">https://weights-as-code.pages.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50699217\">https://news.ycombinator.com/item?id=50699217</a></p>\n<p>Points: 438</p>\n<p># Comments: 144</p>",
-    "published": "2026-11-30T13:00:19",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "A.I. Is His Wingman",
@@ -228,55 +284,6 @@
     "link": "https://www.nytimes.com/2026/11/25/arts/design/artport-whitney-museum-digital-art-ai-paul.html",
     "summary": "A new exhibition celebrates the possibilities of net art and the vision of the pioneering Whitney Museum curator whose commissions defined the field.",
     "published": "2026-11-25T10:02:18",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Blanche Downplays Questions Over Nvidia as Investigators Examine Company’s Customers",
-    "link": "https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html",
-    "summary": "Justice Department investigators have gathered evidence of Nvidia’s high-powered computer chips being illegally diverted by other firms to China, according to people familiar with the inquiries.",
-    "published": "2026-11-24T23:27:37",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
-    "link": "https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html",
-    "summary": "A day after returning to his company, Mr. Huang acknowledged that he had violated Nvidia’s code of conduct and “made some terrible mistakes.”",
-    "published": "2026-11-24T21:46:11",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "OpenAI Engineer Secretly Recorded Dozens of Meetings, Prosecutors Say",
-    "link": "https://www.nytimes.com/2026/11/23/technology/openai-engineer-secret-recordings.html",
-    "summary": "Abdulrahman Alfozan, who has been jailed since October, will be freed on a $1 million bond. Prosecutors say he recorded dozens of meetings.",
-    "published": "2026-11-24T21:09:25",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "From Chinese Factory Town to the Nvidia Scandal: The Rise of Alice Huang",
-    "link": "https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html",
-    "summary": "The woman whose role has become a focus of the Nvidia spying saga grew up in a small town built around a weapons factory. Her jump to finance and the tech world paralleled China’s own.",
-    "published": "2026-11-24T19:19:59",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "With Jensen Huang’s Return as C.E.O., Trump Effectively Overrode Nvidia’s Board",
-    "link": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html",
-    "summary": "Nvidia’s board said Mr. Huang would not be back. But President Trump, who pushed for Mr. Huang’s reinstatement, effectively overrode the board, governance experts said.",
-    "published": "2026-11-24T15:40:14",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Why Trump Put Jensen Huang Back in Charge at Nvidia",
-    "link": "https://www.nytimes.com/2026/11/23/podcasts/why-trump-put-jensen-huang-back-in-charge-at-nvidia.html",
-    "summary": "In a shocking turn, the chip-making giant reinstated its chief executive. We unpack how it happened — and what it means.",
-    "published": "2026-11-24T01:33:12",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Trump’s Extraordinary Nvidia Intervention Sidelines National Security Concerns",
-    "link": "https://www.nytimes.com/2026/11/23/us/politics/trump-nvidia-national-security.html",
-    "summary": "President Trump’s move to put Jensen Huang back at the helm of Nvidia caps his indifference to the warnings of his own intelligence agencies.",
-    "published": "2026-11-24T00:55:56",
     "source": "NYT > Technology"
   }
 ]
