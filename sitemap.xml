@@ -1,115 +1,147 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hardrivetech.github.io/ACS//</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://data.yappman.com/shelf-price-index/</loc>
+    <lastmod>2026-12-03T10:23:15</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html</loc>
+    <lastmod>2026-12-03T10:04:43</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html</loc>
+    <lastmod>2026-12-03T10:04:38</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html</loc>
+    <lastmod>2026-12-03T10:04:25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html</loc>
+    <lastmod>2026-12-03T10:00:40</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-killchain.airwars.org</loc>
+    <lastmod>2026-12-03T08:18:38</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/welcome-to-the-sunny-side/misa77/tree/main</loc>
+    <lastmod>2026-12-03T08:07:51</lastmod>
+  </url>
+  <url>
+    <loc>https://jiga.io/about-us/</loc>
+    <lastmod>2026-12-03T07:00:05</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/dellarb/registreasy</loc>
+    <lastmod>2026-12-03T04:53:34</lastmod>
+  </url>
+  <url>
+    <loc>https://openai.com/index/joint-statement-post-quantum-cryptography/</loc>
+    <lastmod>2026-12-03T03:58:00</lastmod>
+  </url>
+  <url>
+    <loc>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</loc>
+    <lastmod>2026-12-03T03:55:54</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html</loc>
+    <lastmod>2026-12-03T02:36:17</lastmod>
+  </url>
+  <url>
+    <loc>https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/</loc>
+    <lastmod>2026-12-03T01:07:42</lastmod>
+  </url>
+  <url>
+    <loc>https://twitter.com/Steve_Yegge/status/2127977854944288923</loc>
+    <lastmod>2026-12-02T21:52:43</lastmod>
+  </url>
+  <url>
+    <loc>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</loc>
+    <lastmod>2026-12-02T21:26:00</lastmod>
+  </url>
+  <url>
+    <loc>https://guitarist.tools</loc>
+    <lastmod>2026-12-02T20:40:38</lastmod>
+  </url>
+  <url>
+    <loc>https://www.dwarkesh.com/p/no-internal-external-gap</loc>
+    <lastmod>2026-12-02T20:28:54</lastmod>
+  </url>
+  <url>
+    <loc>https://words.filippo.io/nsa-advisory/</loc>
+    <lastmod>2026-12-02T19:24:41</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html</loc>
+    <lastmod>2026-12-02T19:14:52</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html</loc>
+    <lastmod>2026-12-02T18:55:01</lastmod>
+  </url>
+  <url>
+    <loc>https://codeberg.org/ziglang/zig/pulls/37793</loc>
+    <lastmod>2026-12-02T18:42:21</lastmod>
+  </url>
+  <url>
+    <loc>https://8e9f.github.io/amber_eye/</loc>
+    <lastmod>2026-12-02T18:38:35</lastmod>
+  </url>
+  <url>
+    <loc>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</loc>
+    <lastmod>2026-12-02T18:22:32</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html</loc>
+    <lastmod>2026-12-02T18:17:49</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/laravel/go</loc>
+    <lastmod>2026-12-02T18:16:11</lastmod>
+  </url>
+  <url>
+    <loc>https://marcarea.com/weblog/2026/11/04/ai-and-me</loc>
+    <lastmod>2026-12-02T18:00:41</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html</loc>
+    <lastmod>2026-12-02T17:22:35</lastmod>
+  </url>
+  <url>
+    <loc>https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</loc>
+    <lastmod>2026-12-02T16:35:22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</loc>
+    <lastmod>2026-12-02T15:52:27</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html</loc>
+    <lastmod>2026-12-02T14:14:44</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html</loc>
+    <lastmod>2026-12-02T13:00:06</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html</loc>
     <lastmod>2026-12-02T05:22:51</lastmod>
   </url>
   <url>
-    <loc>https://tourofpython.dev</loc>
-    <lastmod>2026-12-02T04:05:03</lastmod>
-  </url>
-  <url>
-    <loc>https://addyosmani.com/blog/cognitive-surrender/</loc>
-    <lastmod>2026-12-02T03:58:22</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html</loc>
-    <lastmod>2026-12-02T03:52:13</lastmod>
-  </url>
-  <url>
-    <loc>https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</loc>
-    <lastmod>2026-12-02T03:49:59</lastmod>
-  </url>
-  <url>
     <loc>https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html</loc>
     <lastmod>2026-12-02T03:01:52</lastmod>
-  </url>
-  <url>
-    <loc>https://openmono.com/</loc>
-    <lastmod>2026-12-02T02:50:06</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html</loc>
-    <lastmod>2026-12-02T02:45:54</lastmod>
-  </url>
-  <url>
-    <loc>https://github.com/Vinay-Umrethe/heretic</loc>
-    <lastmod>2026-12-02T02:30:49</lastmod>
-  </url>
-  <url>
-    <loc>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</loc>
-    <lastmod>2026-12-02T01:56:11</lastmod>
-  </url>
-  <url>
-    <loc>https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/</loc>
-    <lastmod>2026-12-02T00:52:21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html</loc>
-    <lastmod>2026-12-02T00:50:42</lastmod>
-  </url>
-  <url>
-    <loc>https://xetera.dev/article/finding-your-isp-routers-credentials</loc>
-    <lastmod>2026-12-02T00:08:29</lastmod>
-  </url>
-  <url>
-    <loc>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</loc>
-    <lastmod>2026-12-01T23:04:12</lastmod>
-  </url>
-  <url>
-    <loc>https://www.microcontroland.org/en/projet.html</loc>
-    <lastmod>2026-12-01T21:47:47</lastmod>
-  </url>
-  <url>
-    <loc>https://caveman.so/news/introducing-caveling-2-mini</loc>
-    <lastmod>2026-12-01T21:20:01</lastmod>
-  </url>
-  <url>
-    <loc>https://www.sltrib.com/annual-report-2026/</loc>
-    <lastmod>2026-12-01T21:14:21</lastmod>
-  </url>
-  <url>
-    <loc>https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers</loc>
-    <lastmod>2026-12-01T20:39:45</lastmod>
-  </url>
-  <url>
-    <loc>https://spectrum.ieee.org/sram-memory-z2ram</loc>
-    <lastmod>2026-12-01T20:30:45</lastmod>
-  </url>
-  <url>
-    <loc>https://atproto.com/blog/the-spaces-public-beta-is-now-live</loc>
-    <lastmod>2026-12-01T19:07:37</lastmod>
-  </url>
-  <url>
-    <loc>https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/</loc>
-    <lastmod>2026-12-01T18:05:55</lastmod>
-  </url>
-  <url>
-    <loc>https://www.aboutamazon.com/amazon-ergo</loc>
-    <lastmod>2026-12-01T17:52:30</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html</loc>
     <lastmod>2026-12-01T17:41:01</lastmod>
   </url>
   <url>
-    <loc>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</loc>
-    <lastmod>2026-12-01T17:06:27</lastmod>
-  </url>
-  <url>
-    <loc>https://astral.sh/blog/ty-1.0</loc>
-    <lastmod>2026-12-01T16:55:20</lastmod>
-  </url>
-  <url>
     <loc>https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html</loc>
     <lastmod>2026-12-01T16:47:02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.requesty.ai/blog/claude-5-minute-prompt-cache</loc>
-    <lastmod>2026-12-01T16:27:59</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html</loc>
@@ -146,25 +178,5 @@
   <url>
     <loc>https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html</loc>
     <lastmod>2026-11-27T02:45:41</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html</loc>
-    <lastmod>2026-11-25T22:44:56</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html</loc>
-    <lastmod>2026-11-25T21:36:35</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html</loc>
-    <lastmod>2026-11-25T21:30:58</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/11/25/technology/personaltech/apps-widgets.html</loc>
-    <lastmod>2026-11-25T10:03:56</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/11/25/arts/design/artport-whitney-museum-digital-art-ai-paul.html</loc>
-    <lastmod>2026-11-25T10:02:18</lastmod>
   </url>
 </urlset>
