@@ -1,58 +1,156 @@
 [
   {
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-    "summary": "<p>Article URL: <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">https://openai.com/index/joint-statement-recent-advances-cryptography/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775658\">https://news.ycombinator.com/item?id=50775658</a></p>\n<p>Points: 27</p>\n<p># Comments: 9</p>",
-    "published": "2026-12-05T17:24:50",
+    "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+    "link": "https://artie.com/careers",
+    "summary": "<p>Article URL: <a href=\"https://artie.com/careers\">https://artie.com/careers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785408\">https://news.ycombinator.com/item?id=50785408</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-06T17:04:06",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">https://www.anthropic.com/news/joint-statement-cryptography</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775641\">https://news.ycombinator.com/item?id=50775641</a></p>\n<p>Points: 20</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-05T17:22:31",
+    "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+    "link": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+    "summary": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+    "published": "2026-12-06T16:24:50",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "summary": "<p>Article URL: <a href=\"https://www.dogatekin.com/blog/zurich-cryptogram/\">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785014\">https://news.ycombinator.com/item?id=50785014</a></p>\n<p>Points: 66</p>\n<p># Comments: 2</p>",
+    "published": "2026-12-06T16:20:37",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "link": "https://mistral.ai/products/vibe/",
-    "summary": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 63</p>\n<p># Comments: 23</p>",
-    "published": "2026-12-05T15:38:36",
+    "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 275</p>\n<p># Comments: 45</p>",
+    "published": "2026-12-06T16:04:41",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-    "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-    "summary": "<p>Article URL: <a href=\"https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/\">https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774533\">https://news.ycombinator.com/item?id=50774533</a></p>\n<p>Points: 43</p>\n<p># Comments: 5</p>",
-    "published": "2026-12-05T15:34:07",
+    "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
+    "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+    "summary": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
+    "published": "2026-12-06T14:47:28",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/ns123abc/status/2128911006709457268\">https://twitter.com/ns123abc/status/2128911006709457268</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784182\">https://news.ycombinator.com/item?id=50784182</a></p>\n<p>Points: 146</p>\n<p># Comments: 69</p>",
+    "published": "2026-12-06T14:46:23",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-    "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-    "summary": "<p>Article URL: <a href=\"https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1\">https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773964\">https://news.ycombinator.com/item?id=50773964</a></p>\n<p>Points: 83</p>\n<p># Comments: 19</p>",
-    "published": "2026-12-05T14:34:08",
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+    "summary": "<p>Article URL: <a href=\"https://blog.everstrike.io/mt-gox-repayment-timeline/\">https://blog.everstrike.io/mt-gox-repayment-timeline/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784058\">https://news.ycombinator.com/item?id=50784058</a></p>\n<p>Points: 62</p>\n<p># Comments: 30</p>",
+    "published": "2026-12-06T14:28:54",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-    "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-    "summary": "<p>Article URL: <a href=\"https://journals.sagepub.com/doi/10.1177/10949968261487442\">https://journals.sagepub.com/doi/10.1177/10949968261487442</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773867\">https://news.ycombinator.com/item?id=50773867</a></p>\n<p>Points: 24</p>\n<p># Comments: 3</p>",
-    "published": "2026-12-05T14:23:49",
+    "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+    "link": "https://rootbar.app/",
+    "summary": "<p>Article URL: <a href=\"https://rootbar.app/\">https://rootbar.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784033\">https://news.ycombinator.com/item?id=50784033</a></p>\n<p>Points: 17</p>\n<p># Comments: 7</p>",
+    "published": "2026-12-06T14:23:59",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-    "link": "https://rlvrbook.com/",
-    "summary": "<p>Article URL: <a href=\"https://rlvrbook.com/\">https://rlvrbook.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773827\">https://news.ycombinator.com/item?id=50773827</a></p>\n<p>Points: 35</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-05T14:18:04",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "summary": "<p>Article URL: <a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783703\">https://news.ycombinator.com/item?id=50783703</a></p>\n<p>Points: 272</p>\n<p># Comments: 126</p>",
+    "published": "2026-12-06T13:36:11",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-    "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-    "summary": "<p>Article URL: <a href=\"https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/\">https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773634\">https://news.ycombinator.com/item?id=50773634</a></p>\n<p>Points: 35</p>\n<p># Comments: 13</p>",
-    "published": "2026-12-05T14:00:02",
+    "title": "An Antikythera Field Trip",
+    "link": "https://analogue.press/p/an-antikythera-field-trip",
+    "summary": "<p>Article URL: <a href=\"https://analogue.press/p/an-antikythera-field-trip\">https://analogue.press/p/an-antikythera-field-trip</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783448\">https://news.ycombinator.com/item?id=50783448</a></p>\n<p>Points: 40</p>\n<p># Comments: 8</p>",
+    "published": "2026-12-06T12:57:20",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Local models are good enough now",
+    "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "summary": "<p>Article URL: <a href=\"https://www.potluria.com/blog/local-models-are-good-enough-now\">https://www.potluria.com/blog/local-models-are-good-enough-now</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783316\">https://news.ycombinator.com/item?id=50783316</a></p>\n<p>Points: 325</p>\n<p># Comments: 258</p>",
+    "published": "2026-12-06T12:32:50",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "summary": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781892\">https://news.ycombinator.com/item?id=50781892</a></p>\n<p>Points: 227</p>\n<p># Comments: 114</p>",
+    "published": "2026-12-06T07:53:47",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Minisign 2 Is Here",
+    "link": "https://00f.net/2026/12/04/minisign2/",
+    "summary": "<p>Article URL: <a href=\"https://00f.net/2026/12/04/minisign2/\">https://00f.net/2026/12/04/minisign2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781605\">https://news.ycombinator.com/item?id=50781605</a></p>\n<p>Points: 161</p>\n<p># Comments: 20</p>",
+    "published": "2026-12-06T06:49:14",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "summary": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://news.ycombinator.com/item?id=50781297</a></p>\n<p>Points: 339</p>\n<p># Comments: 104</p>",
+    "published": "2026-12-06T05:37:18",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "summary": "<p>Article URL: <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">https://microsoft.ai/news/mai-transcribe-2-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780836\">https://news.ycombinator.com/item?id=50780836</a></p>\n<p>Points: 352</p>\n<p># Comments: 114</p>",
+    "published": "2026-12-06T04:03:56",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "summary": "<p>Article URL: <a href=\"https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780204\">https://news.ycombinator.com/item?id=50780204</a></p>\n<p>Points: 277</p>\n<p># Comments: 103</p>",
+    "published": "2026-12-06T02:14:12",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Open Music Theory",
+    "link": "https://viva.pressbooks.pub/openmusictheory/",
+    "summary": "<p>Article URL: <a href=\"https://viva.pressbooks.pub/openmusictheory/\">https://viva.pressbooks.pub/openmusictheory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780145\">https://news.ycombinator.com/item?id=50780145</a></p>\n<p>Points: 231</p>\n<p># Comments: 80</p>",
+    "published": "2026-12-06T02:03:12",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "link": "https://github.com/ActionRetro/nugget-linux",
+    "summary": "<p>Article URL: <a href=\"https://github.com/ActionRetro/nugget-linux\">https://github.com/ActionRetro/nugget-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779630\">https://news.ycombinator.com/item?id=50779630</a></p>\n<p>Points: 176</p>\n<p># Comments: 46</p>",
+    "published": "2026-12-06T00:37:45",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "summary": "<p>Article URL: <a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779419\">https://news.ycombinator.com/item?id=50779419</a></p>\n<p>Points: 463</p>\n<p># Comments: 146</p>",
+    "published": "2026-12-06T00:06:28",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "I gave Claude a $100 drone and some instructions",
+    "link": "https://oleksgorpynich.com/blog/claude-drone",
+    "summary": "<p>Article URL: <a href=\"https://oleksgorpynich.com/blog/claude-drone\">https://oleksgorpynich.com/blog/claude-drone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778976\">https://news.ycombinator.com/item?id=50778976</a></p>\n<p>Points: 296</p>\n<p># Comments: 110</p>",
+    "published": "2026-12-05T23:13:03",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+    "link": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+    "summary": "<p>Article URL: <a href=\"https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/\">https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778191\">https://news.ycombinator.com/item?id=50778191</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
+    "published": "2026-12-05T21:46:45",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "link": "https://www.openbridge.no",
+    "summary": "<p>Article URL: <a href=\"https://www.openbridge.no\">https://www.openbridge.no</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778049\">https://news.ycombinator.com/item?id=50778049</a></p>\n<p>Points: 426</p>\n<p># Comments: 97</p>",
+    "published": "2026-12-05T21:31:51",
     "source": "Hacker News: Front Page"
   },
   {
@@ -63,34 +161,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Website where an animated cat generates your password",
-    "link": "https://www.catpassword.com",
-    "summary": "<p>Article URL: <a href=\"https://www.catpassword.com\">https://www.catpassword.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773516\">https://news.ycombinator.com/item?id=50773516</a></p>\n<p>Points: 129</p>\n<p># Comments: 45</p>",
-    "published": "2026-12-05T13:49:49",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
-    "link": "https://kidger.site/thoughts/just-know-stuff/",
-    "summary": "<p>Article URL: <a href=\"https://kidger.site/thoughts/just-know-stuff/\">https://kidger.site/thoughts/just-know-stuff/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773386\">https://news.ycombinator.com/item?id=50773386</a></p>\n<p>Points: 18</p>\n<p># Comments: 6</p>",
-    "published": "2026-12-05T13:36:57",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-    "link": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
-    "summary": "<p>Article URL: <a href=\"https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/\">https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773291\">https://news.ycombinator.com/item?id=50773291</a></p>\n<p>Points: 11</p>\n<p># Comments: 3</p>",
-    "published": "2026-12-05T13:28:06",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Why not rewrite ESLint in Rust?",
-    "link": "https://github.com/eslint/eslint/discussions/21626",
-    "summary": "<p>Article URL: <a href=\"https://github.com/eslint/eslint/discussions/21626\">https://github.com/eslint/eslint/discussions/21626</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773224\">https://news.ycombinator.com/item?id=50773224</a></p>\n<p>Points: 125</p>\n<p># Comments: 116</p>",
-    "published": "2026-12-05T13:19:55",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
     "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
     "summary": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined President Trump on a trip to China in May.",
@@ -98,67 +168,11 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "OpenAI mcpfs: MCP Filesystem Tools",
-    "link": "https://github.com/openai/mcpfs",
-    "summary": "<p>Article URL: <a href=\"https://github.com/openai/mcpfs\">https://github.com/openai/mcpfs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773105\">https://news.ycombinator.com/item?id=50773105</a></p>\n<p>Points: 61</p>\n<p># Comments: 28</p>",
-    "published": "2026-12-05T13:06:08",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "summary": "<p><a href=\"https://www.undeadly.org/cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https://www.undeadly.org/cgi?action=article;sid=202612051219...</a><p><a href=\"https://web.archive.org/web/20261205154533/https://www.undeadly.org/cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https://web.archive.org/web/20261205154533/https://www.undea...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772977\">https://news.ycombinator.com/item?id=50772977</a></p>\n<p>Points: 285</p>\n<p># Comments: 136</p>",
-    "published": "2026-12-05T12:51:07",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-    "link": "https://github.com/microtun/microtun-boot",
-    "summary": "<p>Article URL: <a href=\"https://github.com/microtun/microtun-boot\">https://github.com/microtun/microtun-boot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772972\">https://news.ycombinator.com/item?id=50772972</a></p>\n<p>Points: 47</p>\n<p># Comments: 14</p>",
-    "published": "2026-12-05T12:50:49",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "OpenEMR Electronic Health Record Platform Under Siege",
-    "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-    "summary": "<p>Article URL: <a href=\"https://www.vulncheck.com/blog/openemr-under-siege\">https://www.vulncheck.com/blog/openemr-under-siege</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772881\">https://news.ycombinator.com/item?id=50772881</a></p>\n<p>Points: 77</p>\n<p># Comments: 16</p>",
-    "published": "2026-12-05T12:37:21",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-    "link": "https://github.com/jiaminres/drop-the-ffn",
-    "summary": "<p>Article URL: <a href=\"https://github.com/jiaminres/drop-the-ffn\">https://github.com/jiaminres/drop-the-ffn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772813\">https://news.ycombinator.com/item?id=50772813</a></p>\n<p>Points: 23</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-05T12:25:26",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Your Attention Costs $100k",
-    "link": "https://tornikeo.com/your-attention-costs-100k/",
-    "summary": "<p>Article URL: <a href=\"https://tornikeo.com/your-attention-costs-100k/\">https://tornikeo.com/your-attention-costs-100k/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772169\">https://news.ycombinator.com/item?id=50772169</a></p>\n<p>Points: 795</p>\n<p># Comments: 365</p>",
-    "published": "2026-12-05T10:41:53",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
     "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
     "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
     "published": "2026-12-05T09:55:43",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "California to require businesses to provide customers with human support",
-    "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-    "summary": "<p>Article URL: <a href=\"https://calmatters.digitaldemocracy.org/bills/b-29278\">https://calmatters.digitaldemocracy.org/bills/b-29278</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50771319\">https://news.ycombinator.com/item?id=50771319</a></p>\n<p>Points: 480</p>\n<p># Comments: 292</p>",
-    "published": "2026-12-05T08:00:58",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Google Play Integrity locks out alternative operating systems",
-    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-    "summary": "<p>Article URL: <a href=\"https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770970\">https://news.ycombinator.com/item?id=50770970</a></p>\n<p>Points: 596</p>\n<p># Comments: 269</p>",
-    "published": "2026-12-05T06:44:19",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
@@ -389,13 +403,6 @@
     "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
     "summary": "A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.",
     "published": "2026-11-30T15:11:32",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "A.I. Is His Wingman",
-    "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
-    "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
-    "published": "2026-11-30T02:41:43",
     "source": "NYT > Technology"
   }
 ]
