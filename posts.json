@@ -1,9 +1,191 @@
 [
   {
-    "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-    "link": "https://artie.com/careers",
-    "summary": "<p>Article URL: <a href=\"https://artie.com/careers\">https://artie.com/careers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785408\">https://news.ycombinator.com/item?id=50785408</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-06T17:04:06",
+    "title": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest",
+    "summary": "",
+    "published": "2026-12-07T22:10:19",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+    "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+    "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+    "published": "2026-12-07T21:50:53",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
+    "link": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
+    "summary": "His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.",
+    "published": "2026-12-07T21:41:17",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "How One Man Uses Claude as His Secret Dating Coach",
+    "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+    "summary": "How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love.",
+    "published": "2026-12-07T21:32:50",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "summary": "<p>Article URL: <a href=\"https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/\">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800830\">https://news.ycombinator.com/item?id=50800830</a></p>\n<p>Points: 30</p>\n<p># Comments: 8</p>",
+    "published": "2026-12-07T21:20:41",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "summary": "<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/07/3\">https://www.openwall.com/lists/oss-security/2026/12/07/3</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50800677\">https://news.ycombinator.com/item?id=50800677</a></p>\n<p>Points: 146</p>\n<p># Comments: 13</p>",
+    "published": "2026-12-07T21:06:26",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "link": "https://cohere.com/blog/transcribe-2",
+    "summary": "<p>Article URL: <a href=\"https://cohere.com/blog/transcribe-2\">https://cohere.com/blog/transcribe-2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799662\">https://news.ycombinator.com/item?id=50799662</a></p>\n<p>Points: 142</p>\n<p># Comments: 48</p>",
+    "published": "2026-12-07T19:49:54",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Disruption with GitHub Actions",
+    "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "summary": "<p>Article URL: <a href=\"https://www.githubstatus.com/incidents/53t083fsgv4t\">https://www.githubstatus.com/incidents/53t083fsgv4t</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799396\">https://news.ycombinator.com/item?id=50799396</a></p>\n<p>Points: 75</p>\n<p># Comments: 38</p>",
+    "published": "2026-12-07T19:30:37",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Thank You HN: Six Years of Mathematics",
+    "link": "https://news.ycombinator.com/item?id=50798828",
+    "summary": "<p>Six years ago, the HN comment <a href=\"https://news.ycombinator.com/item?id=22407624\">https://news.ycombinator.com/item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master's in Mathematics with Distinction.<p>I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https://susam.net/msc-maths.html\" rel=\"nofollow\">https://susam.net/msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50798828\">https://news.ycombinator.com/item?id=50798828</a></p>\n<p>Points: 425</p>\n<p># Comments: 61</p>",
+    "published": "2026-12-07T18:46:09",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The Public Interrogation of Jensen Huang",
+    "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+    "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
+    "published": "2026-12-07T18:44:32",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+    "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+    "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+    "published": "2026-12-07T18:07:03",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "link": "https://news.ycombinator.com/item?id=50797973",
+    "summary": "<p>I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn't seem all that far fetched when looking 5-10 years into the future) what's the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won't just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I'm not so sure. And I don't know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797973\">https://news.ycombinator.com/item?id=50797973</a></p>\n<p>Points: 137</p>\n<p># Comments: 156</p>",
+    "published": "2026-12-07T17:37:36",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+    "link": "https://www.runconverge.com/careers/product-engineer",
+    "summary": "<p>Article URL: <a href=\"https://www.runconverge.com/careers/product-engineer\">https://www.runconverge.com/careers/product-engineer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797518\">https://news.ycombinator.com/item?id=50797518</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-07T17:01:25",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "They are vibecoding in the field",
+    "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "summary": "<p>Article URL: <a href=\"https://fig.blue/posts/they-are-vibecoding-in-the-field/\">https://fig.blue/posts/they-are-vibecoding-in-the-field/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797510\">https://news.ycombinator.com/item?id=50797510</a></p>\n<p>Points: 328</p>\n<p># Comments: 202</p>",
+    "published": "2026-12-07T17:00:54",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "GitHub needs collective moderation primitives",
+    "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "summary": "<p>Article URL: <a href=\"https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797440\">https://news.ycombinator.com/item?id=50797440</a></p>\n<p>Points: 156</p>\n<p># Comments: 79</p>",
+    "published": "2026-12-07T16:54:26",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "summary": "<p>Article URL: <a href=\"https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap\">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797321\">https://news.ycombinator.com/item?id=50797321</a></p>\n<p>Points: 195</p>\n<p># Comments: 130</p>",
+    "published": "2026-12-07T16:44:34",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Little Snitch 7 is available",
+    "link": "https://www.obdev.at/products/littlesnitch/index.html",
+    "summary": "<p>Article URL: <a href=\"https://www.obdev.at/products/littlesnitch/index.html\">https://www.obdev.at/products/littlesnitch/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797207\">https://news.ycombinator.com/item?id=50797207</a></p>\n<p>Points: 205</p>\n<p># Comments: 113</p>",
+    "published": "2026-12-07T16:35:15",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+    "link": "https://arxiv.org/abs/2612.07426",
+    "summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.07426\">https://arxiv.org/abs/2612.07426</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50797112\">https://news.ycombinator.com/item?id=50797112</a></p>\n<p>Points: 137</p>\n<p># Comments: 96</p>",
+    "published": "2026-12-07T16:26:54",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "link": "https://news.ycombinator.com/item?id=50796504",
+    "summary": "<p>Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist.<p>I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output.<p>This is not to say workflows don't matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796504\">https://news.ycombinator.com/item?id=50796504</a></p>\n<p>Points: 49</p>\n<p># Comments: 49</p>",
+    "published": "2026-12-07T15:39:06",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Bento: Take Software Apart",
+    "link": "https://takeitapart.app/",
+    "summary": "<p>Article URL: <a href=\"https://takeitapart.app/\">https://takeitapart.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796407\">https://news.ycombinator.com/item?id=50796407</a></p>\n<p>Points: 144</p>\n<p># Comments: 57</p>",
+    "published": "2026-12-07T15:30:00",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "summary": "<p>Article URL: <a href=\"https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/\">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50796259\">https://news.ycombinator.com/item?id=50796259</a></p>\n<p>Points: 148</p>\n<p># Comments: 55</p>",
+    "published": "2026-12-07T15:19:41",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+    "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "summary": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+    "published": "2026-12-07T15:18:30",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Materia-UI: A Final Fantasy VII UI component library",
+    "link": "https://www.materia-ui.com/",
+    "summary": "<p>Article URL: <a href=\"https://www.materia-ui.com/\">https://www.materia-ui.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50795676\">https://news.ycombinator.com/item?id=50795676</a></p>\n<p>Points: 667</p>\n<p># Comments: 136</p>",
+    "published": "2026-12-07T14:32:15",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+    "link": "https://www.int08h.com/post/p-256-obituary/",
+    "summary": "<p>Article URL: <a href=\"https://www.int08h.com/post/p-256-obituary/\">https://www.int08h.com/post/p-256-obituary/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794739\">https://news.ycombinator.com/item?id=50794739</a></p>\n<p>Points: 268</p>\n<p># Comments: 103</p>",
+    "published": "2026-12-07T13:02:00",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Tesla and SpaceX end talks over merger",
+    "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+    "summary": "<p><a href=\"https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428\" rel=\"nofollow\">https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-...</a><p><a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV\" rel=\"nofollow\">https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50794287\">https://news.ycombinator.com/item?id=50794287</a></p>\n<p>Points: 281</p>\n<p># Comments: 443</p>",
+    "published": "2026-12-07T12:12:10",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "summary": "<p>Article URL: <a href=\"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793983\">https://news.ycombinator.com/item?id=50793983</a></p>\n<p>Points: 494</p>\n<p># Comments: 135</p>",
+    "published": "2026-12-07T11:35:17",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "summary": "<p>Article URL: <a href=\"https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/\">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793627\">https://news.ycombinator.com/item?id=50793627</a></p>\n<p>Points: 462</p>\n<p># Comments: 161</p>",
+    "published": "2026-12-07T10:46:20",
     "source": "Hacker News: Front Page"
   },
   {
@@ -14,144 +196,11 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Cracking the cryptogram in a Zürich law firm's window",
-    "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-    "summary": "<p>Article URL: <a href=\"https://www.dogatekin.com/blog/zurich-cryptogram/\">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785014\">https://news.ycombinator.com/item?id=50785014</a></p>\n<p>Points: 66</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-06T16:20:37",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-    "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-    "summary": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 275</p>\n<p># Comments: 45</p>",
-    "published": "2026-12-06T16:04:41",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
     "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
     "summary": "Even as online marketplaces remove them from their digital shelves, the chatty plush toys that use artificial intelligence continue to circulate.",
     "published": "2026-12-06T14:47:28",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-    "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/ns123abc/status/2128911006709457268\">https://twitter.com/ns123abc/status/2128911006709457268</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784182\">https://news.ycombinator.com/item?id=50784182</a></p>\n<p>Points: 146</p>\n<p># Comments: 69</p>",
-    "published": "2026-12-06T14:46:23",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-    "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-    "summary": "<p>Article URL: <a href=\"https://blog.everstrike.io/mt-gox-repayment-timeline/\">https://blog.everstrike.io/mt-gox-repayment-timeline/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784058\">https://news.ycombinator.com/item?id=50784058</a></p>\n<p>Points: 62</p>\n<p># Comments: 30</p>",
-    "published": "2026-12-06T14:28:54",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-    "link": "https://rootbar.app/",
-    "summary": "<p>Article URL: <a href=\"https://rootbar.app/\">https://rootbar.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784033\">https://news.ycombinator.com/item?id=50784033</a></p>\n<p>Points: 17</p>\n<p># Comments: 7</p>",
-    "published": "2026-12-06T14:23:59",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "LLM UI Smells and How to Avoid Them",
-    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "summary": "<p>Article URL: <a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783703\">https://news.ycombinator.com/item?id=50783703</a></p>\n<p>Points: 272</p>\n<p># Comments: 126</p>",
-    "published": "2026-12-06T13:36:11",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "An Antikythera Field Trip",
-    "link": "https://analogue.press/p/an-antikythera-field-trip",
-    "summary": "<p>Article URL: <a href=\"https://analogue.press/p/an-antikythera-field-trip\">https://analogue.press/p/an-antikythera-field-trip</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783448\">https://news.ycombinator.com/item?id=50783448</a></p>\n<p>Points: 40</p>\n<p># Comments: 8</p>",
-    "published": "2026-12-06T12:57:20",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Local models are good enough now",
-    "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-    "summary": "<p>Article URL: <a href=\"https://www.potluria.com/blog/local-models-are-good-enough-now\">https://www.potluria.com/blog/local-models-are-good-enough-now</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50783316\">https://news.ycombinator.com/item?id=50783316</a></p>\n<p>Points: 325</p>\n<p># Comments: 258</p>",
-    "published": "2026-12-06T12:32:50",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-    "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-    "summary": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781892\">https://news.ycombinator.com/item?id=50781892</a></p>\n<p>Points: 227</p>\n<p># Comments: 114</p>",
-    "published": "2026-12-06T07:53:47",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Minisign 2 Is Here",
-    "link": "https://00f.net/2026/12/04/minisign2/",
-    "summary": "<p>Article URL: <a href=\"https://00f.net/2026/12/04/minisign2/\">https://00f.net/2026/12/04/minisign2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781605\">https://news.ycombinator.com/item?id=50781605</a></p>\n<p>Points: 161</p>\n<p># Comments: 20</p>",
-    "published": "2026-12-06T06:49:14",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-    "summary": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://news.ycombinator.com/item?id=50781297</a></p>\n<p>Points: 339</p>\n<p># Comments: 104</p>",
-    "published": "2026-12-06T05:37:18",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-    "summary": "<p>Article URL: <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">https://microsoft.ai/news/mai-transcribe-2-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780836\">https://news.ycombinator.com/item?id=50780836</a></p>\n<p>Points: 352</p>\n<p># Comments: 114</p>",
-    "published": "2026-12-06T04:03:56",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-    "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-    "summary": "<p>Article URL: <a href=\"https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780204\">https://news.ycombinator.com/item?id=50780204</a></p>\n<p>Points: 277</p>\n<p># Comments: 103</p>",
-    "published": "2026-12-06T02:14:12",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Open Music Theory",
-    "link": "https://viva.pressbooks.pub/openmusictheory/",
-    "summary": "<p>Article URL: <a href=\"https://viva.pressbooks.pub/openmusictheory/\">https://viva.pressbooks.pub/openmusictheory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780145\">https://news.ycombinator.com/item?id=50780145</a></p>\n<p>Points: 231</p>\n<p># Comments: 80</p>",
-    "published": "2026-12-06T02:03:12",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "link": "https://github.com/ActionRetro/nugget-linux",
-    "summary": "<p>Article URL: <a href=\"https://github.com/ActionRetro/nugget-linux\">https://github.com/ActionRetro/nugget-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779630\">https://news.ycombinator.com/item?id=50779630</a></p>\n<p>Points: 176</p>\n<p># Comments: 46</p>",
-    "published": "2026-12-06T00:37:45",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "The bitter lesson for agent memory",
-    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "summary": "<p>Article URL: <a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779419\">https://news.ycombinator.com/item?id=50779419</a></p>\n<p>Points: 463</p>\n<p># Comments: 146</p>",
-    "published": "2026-12-06T00:06:28",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "I gave Claude a $100 drone and some instructions",
-    "link": "https://oleksgorpynich.com/blog/claude-drone",
-    "summary": "<p>Article URL: <a href=\"https://oleksgorpynich.com/blog/claude-drone\">https://oleksgorpynich.com/blog/claude-drone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778976\">https://news.ycombinator.com/item?id=50778976</a></p>\n<p>Points: 296</p>\n<p># Comments: 110</p>",
-    "published": "2026-12-05T23:13:03",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
-    "link": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
-    "summary": "<p>Article URL: <a href=\"https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/\">https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778191\">https://news.ycombinator.com/item?id=50778191</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
-    "published": "2026-12-05T21:46:45",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "OpenBridge, a modern standard for industrial UIs",
-    "link": "https://www.openbridge.no",
-    "summary": "<p>Article URL: <a href=\"https://www.openbridge.no\">https://www.openbridge.no</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778049\">https://news.ycombinator.com/item?id=50778049</a></p>\n<p>Points: 426</p>\n<p># Comments: 97</p>",
-    "published": "2026-12-05T21:31:51",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
@@ -178,7 +227,7 @@
     "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
     "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
     "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
-    "published": "2026-12-05T05:01:08",
+    "published": "2026-12-05T05:01:09",
     "source": "NYT > Technology"
   },
   {
@@ -207,20 +256,6 @@
     "link": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
     "summary": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?",
     "published": "2026-12-04T19:15:29",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-    "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-    "summary": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
-    "published": "2026-12-04T17:15:03",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "The Public Interrogation of Jensen Huang",
-    "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-    "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
-    "published": "2026-12-04T15:08:51",
     "source": "NYT > Technology"
   },
   {
@@ -382,27 +417,6 @@
     "link": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
     "summary": "A San Francisco start-up has raised $93.5 million for headphones that turn silently mouthed words into text, joining Apple in a race to make dictation silent.",
     "published": "2026-12-01T10:03:57",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-    "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-    "summary": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
-    "published": "2026-11-30T22:12:39",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
-    "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
-    "summary": "The chip maker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
-    "published": "2026-11-30T16:08:48",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Why A.I. Is Pitting Schools Against Google",
-    "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
-    "summary": "A refusal to unbundle A.I. features from search for students has led some large American school districts to consider removing Google from the classroom.",
-    "published": "2026-11-30T15:11:32",
     "source": "NYT > Technology"
   }
 ]
