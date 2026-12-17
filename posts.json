@@ -1,10 +1,304 @@
 [
   {
-    "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
-    "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
-    "summary": "<p>Article URL: <a href=\"https://blog.cloudflare.com/programmable-flow-protection-ga/\">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50900996\">https://news.ycombinator.com/item?id=50900996</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-15T04:34:04",
+    "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
+    "link": "https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html",
+    "summary": "The $300 Muse Charm offers a direct line to asking an A.I. agent for help with buying movie tickets and researching activities. But it’s no better than a phone at anything.",
+    "published": "2026-12-17T15:28:41",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "summary": "<p>Article URL: <a href=\"https://opencode.ai/changelog/v2.6.0\">https://opencode.ai/changelog/v2.6.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936753\">https://news.ycombinator.com/item?id=50936753</a></p>\n<p>Points: 10</p>\n<p># Comments: 4</p>",
+    "published": "2026-12-17T15:01:06",
     "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+    "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+    "summary": "<p>Article URL: <a href=\"https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/\">https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936494\">https://news.ycombinator.com/item?id=50936494</a></p>\n<p>Points: 13</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-17T14:45:10",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Bill C-22's passage is a generational mistake",
+    "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "summary": "<p>Article URL: <a href=\"https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake\">https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936183\">https://news.ycombinator.com/item?id=50936183</a></p>\n<p>Points: 237</p>\n<p># Comments: 39</p>",
+    "published": "2026-12-17T14:24:52",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Gmail is still locking accounts out of the blue",
+    "link": "https://news.ycombinator.com/item?id=50936177",
+    "summary": "<p>Hey,<p>Long time lurker here.<p>I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.<p>I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.<p>This account was subscribed to Gemini (google one or whatever they call it).<p>Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, I'm not seeing customers mails, etc. etc.<p>Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X<p>Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?<p>Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936177\">https://news.ycombinator.com/item?id=50936177</a></p>\n<p>Points: 63</p>\n<p># Comments: 8</p>",
+    "published": "2026-12-17T14:24:41",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "summary": "<p>Article URL: <a href=\"https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\">https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936130\">https://news.ycombinator.com/item?id=50936130</a></p>\n<p>Points: 70</p>\n<p># Comments: 15</p>",
+    "published": "2026-12-17T14:22:02",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "link": "https://news.ycombinator.com/item?id=50936068",
+    "summary": "<p>https://github.com/php/php-src/releases/tag/php-8.6.1<p>https://github.com/php/php-src/releases/tag/php-8.5.14<p>https://github.com/php/php-src/releases/tag/php-8.4.29<p>https://github.com/php/php-src/releases/tag/php-8.3.38<p>https://github.com/php/php-src/releases/tag/php-8.2.37<p>https://www.php.net/ChangeLog-8.php#PHP_8_6<p>https://www.php.net/ChangeLog-8.php#PHP_8_5<p>https://www.php.net/ChangeLog-8.php#PHP_8_4<p>https://www.php.net/ChangeLog-8.php#PHP_8_3<p>https://www.php.net/ChangeLog-8.php#PHP_8_2<p>== Critical CVEs ==<p>>CVE-2026-151113: PHP Apache module use-after-free during internal redirects<p>https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q<p>>CVE-2026-128988: Shell escaping bypass with legacy charsets can lead to command injection<p>https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp<p>>CVE-2026-150630: PHP Apache module memory corruption after an included script is aborted<p>https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r<p>>CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection<p>https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph<p>>CVE-2026-150691: JIT memory corruption after a process is terminated during a compilation<p>https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936068\">https://news.ycombinator.com/item?id=50936068</a></p>\n<p>Points: 40</p>\n<p># Comments: 9</p>",
+    "published": "2026-12-17T14:18:13",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The campaign to push Northstar web browser into Linux distributions",
+    "link": "https://lwn.net/Articles/1102738/",
+    "summary": "<p>Article URL: <a href=\"https://lwn.net/Articles/1102738/\">https://lwn.net/Articles/1102738/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50935927\">https://news.ycombinator.com/item?id=50935927</a></p>\n<p>Points: 4</p>\n<p># Comments: 2</p>",
+    "published": "2026-12-17T14:06:34",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "summary": "<p>Article URL: <a href=\"https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day\">https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50935626\">https://news.ycombinator.com/item?id=50935626</a></p>\n<p>Points: 12</p>\n<p># Comments: 19</p>",
+    "published": "2026-12-17T13:40:46",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+    "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+    "summary": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+    "published": "2026-12-17T13:34:55",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "What are the export controls at issue in Lutnick’s testimony?",
+    "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+    "summary": "The restrictions have been used for years as a regulatory tool to protect national security and American economic power.",
+    "published": "2026-12-17T13:16:36",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+    "summary": "",
+    "published": "2026-12-17T13:15:30",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Lutnick’s Strategy on Chips Is to Blame the Biden Administration",
+    "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+    "summary": "The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China",
+    "published": "2026-12-17T12:51:41",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick",
+    "link": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html",
+    "summary": "The Commerce Secretary is expected to face lawmaker questions about whether his role in the administration helped his former firm — and his sons — to profit.",
+    "published": "2026-12-17T12:34:17",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
+    "link": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew",
+    "summary": "",
+    "published": "2026-12-17T11:55:24",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+    "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "summary": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html\">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934184\">https://news.ycombinator.com/item?id=50934184</a></p>\n<p>Points: 125</p>\n<p># Comments: 90</p>",
+    "published": "2026-12-17T11:25:20",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+    "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+    "summary": "Commerce Secretary Howard Lutnick will face a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales to China.",
+    "published": "2026-12-17T10:05:04",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+    "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+    "summary": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
+    "published": "2026-12-17T10:02:36",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "link": "https://news.ycombinator.com/item?id=50933107",
+    "summary": "<p>My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"<p>it flagged due to \"Frontier AI\" and sent me to opus5</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933107\">https://news.ycombinator.com/item?id=50933107</a></p>\n<p>Points: 448</p>\n<p># Comments: 202</p>",
+    "published": "2026-12-17T09:18:12",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The case of the bug that caused network cards to catch fire",
+    "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+    "summary": "<p>Article URL: <a href=\"https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/\">https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50932698\">https://news.ycombinator.com/item?id=50932698</a></p>\n<p>Points: 45</p>\n<p># Comments: 18</p>",
+    "published": "2026-12-17T08:25:49",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+    "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+    "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+    "published": "2026-12-17T02:54:58",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+    "summary": "<p>Article URL: <a href=\"https://www.pgbouncer.org/changelog.html#pgbouncer-126x\">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928992\">https://news.ycombinator.com/item?id=50928992</a></p>\n<p>Points: 261</p>\n<p># Comments: 78</p>",
+    "published": "2026-12-17T01:12:08",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "link": "https://seclists.org/oss-sec/2026/q4/1214",
+    "summary": "<p><a href=\"https://agus.red/DirtyWrap\" rel=\"nofollow\">https://agus.red/DirtyWrap</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928210\">https://news.ycombinator.com/item?id=50928210</a></p>\n<p>Points: 552</p>\n<p># Comments: 231</p>",
+    "published": "2026-12-17T00:04:32",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+    "link": "https://news.ycombinator.com/item?id=50927980",
+    "summary": "<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href=\"https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/\" rel=\"nofollow\">https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...</a><p><a href=\"https://windscribe.com/blog/windscribe-is-leaving-canada/\" rel=\"nofollow\">https://windscribe.com/blog/windscribe-is-leaving-canada/</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927980\">https://news.ycombinator.com/item?id=50927980</a></p>\n<p>Points: 2201</p>\n<p># Comments: 886</p>",
+    "published": "2026-12-16T23:44:46",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "link": "https://wisdomtable.ai/",
+    "summary": "<p>Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.<p>The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you.<p>The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words.<p>Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It's free; I cover the AI costs as a gift.<p>The few people I've shown it to have found it fun, and sometimes moving. I'd love to hear what you'd ask it, who's missing from the table, and where it falls short.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927560\">https://news.ycombinator.com/item?id=50927560</a></p>\n<p>Points: 403</p>\n<p># Comments: 112</p>",
+    "published": "2026-12-16T23:02:25",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+    "link": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+    "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
+    "published": "2026-12-16T22:37:16",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+    "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+    "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+    "published": "2026-12-16T22:16:56",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Windscribe Is Leaving Canada",
+    "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+    "summary": "<p>Article URL: <a href=\"https://windscribe.com/blog/windscribe-is-leaving-canada/\">https://windscribe.com/blog/windscribe-is-leaving-canada/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926931\">https://news.ycombinator.com/item?id=50926931</a></p>\n<p>Points: 678</p>\n<p># Comments: 149</p>",
+    "published": "2026-12-16T22:05:48",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+    "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+    "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+    "published": "2026-12-16T21:10:09",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
+    "link": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+    "summary": "Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.",
+    "published": "2026-12-16T20:57:23",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+    "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+    "summary": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+    "published": "2026-12-16T20:56:02",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925298\">https://news.ycombinator.com/item?id=50925298</a></p>\n<p>Points: 342</p>\n<p># Comments: 132</p>",
+    "published": "2026-12-16T20:07:25",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Own Your Phone",
+    "link": "https://www.ownyourphone.org/",
+    "summary": "<p>Article URL: <a href=\"https://www.ownyourphone.org/\">https://www.ownyourphone.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925154\">https://news.ycombinator.com/item?id=50925154</a></p>\n<p>Points: 1527</p>\n<p># Comments: 435</p>",
+    "published": "2026-12-16T19:58:25",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Upcoming Critical PHP Security Release",
+    "link": "https://www.php.net/archive/2026.php",
+    "summary": "<p>Article URL: <a href=\"https://www.php.net/archive/2026.php\">https://www.php.net/archive/2026.php</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925121\">https://news.ycombinator.com/item?id=50925121</a></p>\n<p>Points: 351</p>\n<p># Comments: 216</p>",
+    "published": "2026-12-16T19:56:01",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "summary": "<p>Article URL: <a href=\"https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50924548\">https://news.ycombinator.com/item?id=50924548</a></p>\n<p>Points: 538</p>\n<p># Comments: 144</p>",
+    "published": "2026-12-16T19:19:40",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+    "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+    "summary": "Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
+    "published": "2026-12-16T18:34:08",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "How to Protect Your Private Information From Hackers",
+    "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+    "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
+    "published": "2026-12-16T16:11:03",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "How Hackers Are Stealing Your Deepest Secrets",
+    "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+    "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
+    "published": "2026-12-16T14:15:31",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+    "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+    "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
+    "published": "2026-12-16T00:12:24",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+    "link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+    "summary": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
+    "published": "2026-12-15T17:23:10",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+    "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+    "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+    "published": "2026-12-15T13:59:21",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+    "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+    "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+    "published": "2026-12-15T13:52:40",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+    "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+    "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+    "published": "2026-12-15T11:03:14",
+    "source": "NYT > Technology"
   },
   {
     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
@@ -12,139 +306,6 @@
     "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
     "published": "2026-12-15T02:29:27",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-    "link": "https://taggart-tech.com/edge/",
-    "summary": "<p>Article URL: <a href=\"https://taggart-tech.com/edge/\">https://taggart-tech.com/edge/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899866\">https://news.ycombinator.com/item?id=50899866</a></p>\n<p>Points: 55</p>\n<p># Comments: 19</p>",
-    "published": "2026-12-15T01:44:10",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "summary": "<p>Article URL: <a href=\"https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026\">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899849\">https://news.ycombinator.com/item?id=50899849</a></p>\n<p>Points: 55</p>\n<p># Comments: 20</p>",
-    "published": "2026-12-15T01:41:33",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Brazil's Nubank will provide an MCP server for AI agents",
-    "link": "https://nu-mcp.nubank.com.br/?lang=en",
-    "summary": "<p>Article URL: <a href=\"https://nu-mcp.nubank.com.br/?lang=en\">https://nu-mcp.nubank.com.br/?lang=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899739\">https://news.ycombinator.com/item?id=50899739</a></p>\n<p>Points: 26</p>\n<p># Comments: 5</p>",
-    "published": "2026-12-15T01:24:02",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "summary": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899404\">https://news.ycombinator.com/item?id=50899404</a></p>\n<p>Points: 391</p>\n<p># Comments: 161</p>",
-    "published": "2026-12-15T00:41:50",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "summary": "<p>Article URL: <a href=\"https://math.mit.edu/~drew/alpoge-anon-claude/index.html\">https://math.mit.edu/~drew/alpoge-anon-claude/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899093\">https://news.ycombinator.com/item?id=50899093</a></p>\n<p>Points: 76</p>\n<p># Comments: 61</p>",
-    "published": "2026-12-15T00:05:28",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
-    "link": "https://deepcybo-physai.github.io/360-JEPA/",
-    "summary": "<p>Article URL: <a href=\"https://deepcybo-physai.github.io/360-JEPA/\">https://deepcybo-physai.github.io/360-JEPA/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50897868\">https://news.ycombinator.com/item?id=50897868</a></p>\n<p>Points: 50</p>\n<p># Comments: 5</p>",
-    "published": "2026-12-14T22:02:43",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "summary": "<p>Article URL: <a href=\"https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/\">https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50897197\">https://news.ycombinator.com/item?id=50897197</a></p>\n<p>Points: 177</p>\n<p># Comments: 43</p>",
-    "published": "2026-12-14T21:12:33",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "link": "https://github.com/ds-kimi/keytremor",
-    "summary": "<p>Article URL: <a href=\"https://github.com/ds-kimi/keytremor\">https://github.com/ds-kimi/keytremor</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50896804\">https://news.ycombinator.com/item?id=50896804</a></p>\n<p>Points: 259</p>\n<p># Comments: 78</p>",
-    "published": "2026-12-14T20:43:21",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Technical Review at Oxide",
-    "link": "https://rfd.shared.oxide.computer/rfd/0801",
-    "summary": "<p>Article URL: <a href=\"https://rfd.shared.oxide.computer/rfd/0801\">https://rfd.shared.oxide.computer/rfd/0801</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50895419\">https://news.ycombinator.com/item?id=50895419</a></p>\n<p>Points: 302</p>\n<p># Comments: 91</p>",
-    "published": "2026-12-14T19:25:33",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "I got hacked and now treat local security with more care",
-    "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-    "summary": "<p>Article URL: <a href=\"https://mrlokans.work/posts/towards-a-more-secure-local-environment/\">https://mrlokans.work/posts/towards-a-more-secure-local-environment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50895210\">https://news.ycombinator.com/item?id=50895210</a></p>\n<p>Points: 245</p>\n<p># Comments: 81</p>",
-    "published": "2026-12-14T19:14:50",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Skydive",
-    "link": "https://openai.com/index/meet-skydive/",
-    "summary": "<p>Article URL: <a href=\"https://openai.com/index/meet-skydive/\">https://openai.com/index/meet-skydive/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50895017\">https://news.ycombinator.com/item?id=50895017</a></p>\n<p>Points: 1262</p>\n<p># Comments: 1106</p>",
-    "published": "2026-12-14T19:02:44",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Simulating iOS and Android",
-    "link": "https://peachsim.com/why",
-    "summary": "<p>Article URL: <a href=\"https://peachsim.com/why\">https://peachsim.com/why</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50894740\">https://news.ycombinator.com/item?id=50894740</a></p>\n<p>Points: 187</p>\n<p># Comments: 29</p>",
-    "published": "2026-12-14T18:45:56",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Permission received from Arm to keep running this site",
-    "link": "https://arm.jonpalmisc.com/?date=20261214",
-    "summary": "<p>Article URL: <a href=\"https://arm.jonpalmisc.com/?date=20261214\">https://arm.jonpalmisc.com/?date=20261214</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50894458\">https://news.ycombinator.com/item?id=50894458</a></p>\n<p>Points: 757</p>\n<p># Comments: 89</p>",
-    "published": "2026-12-14T18:28:49",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-    "link": "https://twitter.com/paulg/status/2132515722815316160",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/paulg/status/2132515722815316160\">https://twitter.com/paulg/status/2132515722815316160</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50894420\">https://news.ycombinator.com/item?id=50894420</a></p>\n<p>Points: 145</p>\n<p># Comments: 162</p>",
-    "published": "2026-12-14T18:25:33",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "No home",
-    "link": "https://ethanmarcotte.com/wrote/no-home/",
-    "summary": "<p>Article URL: <a href=\"https://ethanmarcotte.com/wrote/no-home/\">https://ethanmarcotte.com/wrote/no-home/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50894248\">https://news.ycombinator.com/item?id=50894248</a></p>\n<p>Points: 383</p>\n<p># Comments: 134</p>",
-    "published": "2026-12-14T18:15:13",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "I cut GTA Online loading times by 70% (2021)",
-    "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-    "summary": "<p>Article URL: <a href=\"https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/\">https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893962\">https://news.ycombinator.com/item?id=50893962</a></p>\n<p>Points: 316</p>\n<p># Comments: 126</p>",
-    "published": "2026-12-14T18:00:33",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-    "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-    "summary": "<p>Article URL: <a href=\"https://www.lighthousereports.com/investigation/hidden-exploits/\">https://www.lighthousereports.com/investigation/hidden-exploits/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893491\">https://news.ycombinator.com/item?id=50893491</a></p>\n<p>Points: 242</p>\n<p># Comments: 28</p>",
-    "published": "2026-12-14T17:30:31",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Show HN: Grad – open-source post-training stack for developers",
-    "link": "https://github.com/gradiated/grad",
-    "summary": "<p>for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with.<p>we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from that experience and the whole process of training them felt awkward.<p>we had the data we needed to train a model, but when we actually tried to do it there were tons of papers we needed to read to get up to speed on post-training and a lot of the papers had great training results, but they just didn't work at all on real production data.<p>personally, it also didn't feel great that  had all our traces, given they like to ship entire vertical products to replace their customers. we also wanted to reduce how much data is getting sent to frontier labs.<p>so we started building something to make that loop easier and our repo, Grad, is what came out of that. the idea is to make it as easy as possible for developers to train your own small models on production traces by using pre-configured training recipes that are tested on production data for things like model routers or custom decision models.<p>we were heavy users of decision models and started using them in production, but found untrained decision models didn't perform better than random on some of our evals, because it's hard to decide a task's difficulty level without product specific context.<p>at first we were surprised by how well 500M–4B models did against frontier models on narrow tasks, but it makes sense: a model trained on thousands of previous production traces learns from experience, so it can do better with a lot less general intelligence.<p>this repo will let you post train your own models based on pre-existing imported trace data. it hasn't got anything around data cleaning and evals yet (tell us if you need these, we're curious!), but we felt it was already useful enough we should share here. there are plenty of rough edges, but it's fully open-source and self-hostable if you want to try it on your own traces.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893397\">https://news.ycombinator.com/item?id=50893397</a></p>\n<p>Points: 183</p>\n<p># Comments: 17</p>",
-    "published": "2026-12-14T17:25:06",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Gemini Agent",
-    "link": "https://gemini.google/overview/agent/",
-    "summary": "<p>Article URL: <a href=\"https://gemini.google/overview/agent/\">https://gemini.google/overview/agent/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893169\">https://news.ycombinator.com/item?id=50893169</a></p>\n<p>Points: 487</p>\n<p># Comments: 238</p>",
-    "published": "2026-12-14T17:12:31",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "The Deepening Challenges Facing A.I. Data Center Companies",
@@ -161,31 +322,10 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-    "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-    "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-    "published": "2026-12-14T11:40:20",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-    "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-    "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-    "published": "2026-12-14T10:01:39",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
     "link": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
     "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
     "published": "2026-12-14T00:00:05",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-    "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-    "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-    "published": "2026-12-13T16:23:20",
     "source": "NYT > Technology"
   },
   {
@@ -200,20 +340,6 @@
     "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
     "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
     "published": "2026-12-12T10:01:04",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-    "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-    "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
-    "published": "2026-12-12T10:00:10",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-    "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-    "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-    "published": "2026-12-12T09:02:33",
     "source": "NYT > Technology"
   },
   {
@@ -235,69 +361,6 @@
     "link": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
     "summary": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed.",
     "published": "2026-12-11T10:00:46",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-    "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-    "summary": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
-    "published": "2026-12-11T01:27:12",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-    "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-    "summary": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
-    "published": "2026-12-10T23:03:46",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-    "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-    "summary": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally.",
-    "published": "2026-12-10T09:40:33",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
-    "link": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
-    "summary": "The altered images can be distracting or puzzling but never seem essential. The filmmakers say such tools create deeper connections for the audience. Do they?",
-    "published": "2026-12-10T05:56:46",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
-    "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-    "summary": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
-    "published": "2026-12-09T20:08:15",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Could A.I. Help Struggling American Farmers?",
-    "link": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
-    "summary": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
-    "published": "2026-12-09T15:37:34",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-    "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-    "summary": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
-    "published": "2026-12-08T17:08:22",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Are A.I. Cameras the Future of Farming?",
-    "link": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
-    "summary": "Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency.",
-    "published": "2026-12-08T17:00:44",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
-    "link": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-    "summary": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
-    "published": "2026-12-08T06:32:20",
     "source": "NYT > Technology"
   }
 ]
