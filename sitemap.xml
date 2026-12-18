@@ -1,55 +1,159 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hardrivetech.github.io/ACS//</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html</loc>
-    <lastmod>2026-12-17T15:28:41</lastmod>
+    <loc>https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959</loc>
+    <lastmod>2026-12-18T14:18:32</lastmod>
   </url>
   <url>
-    <loc>https://opencode.ai/changelog/v2.6.0</loc>
-    <lastmod>2026-12-17T15:01:06</lastmod>
+    <loc>https://chalmovsky.com/posts/contabo</loc>
+    <lastmod>2026-12-18T14:10:45</lastmod>
   </url>
   <url>
-    <loc>https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/</loc>
-    <lastmod>2026-12-17T14:45:10</lastmod>
+    <loc>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</loc>
+    <lastmod>2026-12-18T13:52:56</lastmod>
   </url>
   <url>
-    <loc>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</loc>
-    <lastmod>2026-12-17T14:24:52</lastmod>
+    <loc>https://murugappan.com/long-live-annas-archive/</loc>
+    <lastmod>2026-12-18T13:33:32</lastmod>
   </url>
   <url>
-    <loc>https://news.ycombinator.com/item?id=50936177</loc>
-    <lastmod>2026-12-17T14:24:41</lastmod>
+    <loc>https://carette.xyz/posts/money_vs_justice/</loc>
+    <lastmod>2026-12-18T12:27:33</lastmod>
   </url>
   <url>
-    <loc>https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</loc>
-    <lastmod>2026-12-17T14:22:02</lastmod>
+    <loc>https://news.ycombinator.com/item?id=50950472</loc>
+    <lastmod>2026-12-18T12:25:18</lastmod>
   </url>
   <url>
-    <loc>https://news.ycombinator.com/item?id=50936068</loc>
-    <lastmod>2026-12-17T14:18:13</lastmod>
+    <loc>https://enshittification.peng.ly/</loc>
+    <lastmod>2026-12-18T12:24:05</lastmod>
   </url>
   <url>
-    <loc>https://lwn.net/Articles/1102738/</loc>
-    <lastmod>2026-12-17T14:06:34</lastmod>
+    <loc>https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm</loc>
+    <lastmod>2026-12-18T12:01:11</lastmod>
   </url>
   <url>
-    <loc>https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day</loc>
-    <lastmod>2026-12-17T13:40:46</lastmod>
+    <loc>https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html</loc>
+    <lastmod>2026-12-18T11:54:01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</loc>
+    <lastmod>2026-12-18T11:30:32</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html</loc>
+    <lastmod>2026-12-18T11:00:19</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fredrin.com</loc>
+    <lastmod>2026-12-18T08:48:20</lastmod>
+  </url>
+  <url>
+    <loc>https://hamel.dev/blog/posts/benchmarks/</loc>
+    <lastmod>2026-12-18T08:44:07</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/jonathanmuller/NoModem</loc>
+    <lastmod>2026-12-18T05:40:48</lastmod>
+  </url>
+  <url>
+    <loc>https://github.com/web-casa/divemakeup</loc>
+    <lastmod>2026-12-18T05:30:04</lastmod>
+  </url>
+  <url>
+    <loc>https://meet.hn</loc>
+    <lastmod>2026-12-18T04:55:30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.gr.inc/releases/relic</loc>
+    <lastmod>2026-12-18T04:32:10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html</loc>
+    <lastmod>2026-12-18T03:32:43</lastmod>
+  </url>
+  <url>
+    <loc>https://livingmechanisms.com/blog/piaf-in-shenzhen/</loc>
+    <lastmod>2026-12-18T03:26:32</lastmod>
+  </url>
+  <url>
+    <loc>https://arxiv.org/abs/2612.26424</loc>
+    <lastmod>2026-12-18T02:53:49</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html</loc>
+    <lastmod>2026-12-17T23:09:06</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html</loc>
+    <lastmod>2026-12-17T22:52:33</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pangram.com/blog/false-positive-bounty-update-2026</loc>
+    <lastmod>2026-12-17T22:46:08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html</loc>
+    <lastmod>2026-12-17T22:29:44</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest</loc>
+    <lastmod>2026-12-17T21:51:33</lastmod>
+  </url>
+  <url>
+    <loc>https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/</loc>
+    <lastmod>2026-12-17T21:25:56</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html</loc>
+    <lastmod>2026-12-17T21:24:04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html</loc>
+    <lastmod>2026-12-17T21:13:52</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html</loc>
+    <lastmod>2026-12-17T20:50:30</lastmod>
+  </url>
+  <url>
+    <loc>https://nvd.nist.gov/vuln/detail/cve-2026-127227</loc>
+    <lastmod>2026-12-17T20:44:55</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html</loc>
+    <lastmod>2026-12-17T20:24:05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html</loc>
+    <lastmod>2026-12-17T19:49:59</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html</loc>
+    <lastmod>2026-12-17T19:22:20</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html</loc>
+    <lastmod>2026-12-17T19:21:57</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</loc>
+    <lastmod>2026-12-17T16:08:49</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html</loc>
-    <lastmod>2026-12-17T13:34:55</lastmod>
+    <lastmod>2026-12-17T16:02:21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nytimes.com/2026/12/17/technology/personaltech/meta-muse-charm-ai.html</loc>
+    <lastmod>2026-12-17T15:33:38</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony</loc>
     <lastmod>2026-12-17T13:16:36</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest</loc>
-    <lastmod>2026-12-17T13:15:30</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html</loc>
@@ -64,44 +168,8 @@
     <lastmod>2026-12-17T11:55:24</lastmod>
   </url>
   <url>
-    <loc>https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</loc>
-    <lastmod>2026-12-17T11:25:20</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html</loc>
-    <lastmod>2026-12-17T10:05:04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html</loc>
-    <lastmod>2026-12-17T10:02:36</lastmod>
-  </url>
-  <url>
-    <loc>https://news.ycombinator.com/item?id=50933107</loc>
-    <lastmod>2026-12-17T09:18:12</lastmod>
-  </url>
-  <url>
-    <loc>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</loc>
-    <lastmod>2026-12-17T08:25:49</lastmod>
-  </url>
-  <url>
     <loc>https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html</loc>
     <lastmod>2026-12-17T02:54:58</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pgbouncer.org/changelog.html#pgbouncer-126x</loc>
-    <lastmod>2026-12-17T01:12:08</lastmod>
-  </url>
-  <url>
-    <loc>https://seclists.org/oss-sec/2026/q4/1214</loc>
-    <lastmod>2026-12-17T00:04:32</lastmod>
-  </url>
-  <url>
-    <loc>https://news.ycombinator.com/item?id=50927980</loc>
-    <lastmod>2026-12-16T23:44:46</lastmod>
-  </url>
-  <url>
-    <loc>https://wisdomtable.ai/</loc>
-    <lastmod>2026-12-16T23:02:25</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html</loc>
@@ -112,36 +180,12 @@
     <lastmod>2026-12-16T22:16:56</lastmod>
   </url>
   <url>
-    <loc>https://windscribe.com/blog/windscribe-is-leaving-canada/</loc>
-    <lastmod>2026-12-16T22:05:48</lastmod>
-  </url>
-  <url>
     <loc>https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html</loc>
     <lastmod>2026-12-16T21:10:09</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html</loc>
     <lastmod>2026-12-16T20:57:23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</loc>
-    <lastmod>2026-12-16T20:56:02</lastmod>
-  </url>
-  <url>
-    <loc>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</loc>
-    <lastmod>2026-12-16T20:07:25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.ownyourphone.org/</loc>
-    <lastmod>2026-12-16T19:58:25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.php.net/archive/2026.php</loc>
-    <lastmod>2026-12-16T19:56:01</lastmod>
-  </url>
-  <url>
-    <loc>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</loc>
-    <lastmod>2026-12-16T19:19:40</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html</loc>
@@ -154,10 +198,6 @@
   <url>
     <loc>https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html</loc>
     <lastmod>2026-12-16T14:15:31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html</loc>
-    <lastmod>2026-12-16T00:12:24</lastmod>
   </url>
   <url>
     <loc>https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html</loc>
@@ -198,17 +238,5 @@
   <url>
     <loc>https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html</loc>
     <lastmod>2026-12-12T10:01:04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html</loc>
-    <lastmod>2026-12-12T01:42:15</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html</loc>
-    <lastmod>2026-12-11T12:56:05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html</loc>
-    <lastmod>2026-12-11T10:00:46</lastmod>
   </url>
 </urlset>
