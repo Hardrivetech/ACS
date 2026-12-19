@@ -1,73 +1,157 @@
 [
   {
-    "title": "The Future of Libjpeg-Turbo",
-    "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-    "summary": "<p>Article URL: <a href=\"https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\">https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951802\">https://news.ycombinator.com/item?id=50951802</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-18T14:18:32",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "summary": "<p>Article URL: <a href=\"https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964854\">https://news.ycombinator.com/item?id=50964854</a></p>\n<p>Points: 20</p>\n<p># Comments: 19</p>",
+    "published": "2026-12-19T13:39:22",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Contabo got pwned. How bad is it? They'd like to know too",
-    "link": "https://chalmovsky.com/posts/contabo",
-    "summary": "<p>Article URL: <a href=\"https://chalmovsky.com/posts/contabo\">https://chalmovsky.com/posts/contabo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951711\">https://news.ycombinator.com/item?id=50951711</a></p>\n<p>Points: 31</p>\n<p># Comments: 5</p>",
-    "published": "2026-12-18T14:10:45",
+    "title": "The Wastefulness of Tech",
+    "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "summary": "<p>Article URL: <a href=\"https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964784\">https://news.ycombinator.com/item?id=50964784</a></p>\n<p>Points: 96</p>\n<p># Comments: 38</p>",
+    "published": "2026-12-19T13:30:02",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Using Apple's foundation models in Wolfram Language sessions",
-    "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-    "summary": "<p>Article URL: <a href=\"https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659\">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951473\">https://news.ycombinator.com/item?id=50951473</a></p>\n<p>Points: 21</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-18T13:52:56",
+    "title": "Pwning the Wii: Contentbomb",
+    "link": "https://layle.me/posts/contentbomb/",
+    "summary": "<p>Article URL: <a href=\"https://layle.me/posts/contentbomb/\">https://layle.me/posts/contentbomb/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964485\">https://news.ycombinator.com/item?id=50964485</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-19T12:47:13",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Long Live Anna's Archive",
-    "link": "https://murugappan.com/long-live-annas-archive/",
-    "summary": "<p>Article URL: <a href=\"https://murugappan.com/long-live-annas-archive/\">https://murugappan.com/long-live-annas-archive/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951237\">https://news.ycombinator.com/item?id=50951237</a></p>\n<p>Points: 199</p>\n<p># Comments: 63</p>",
-    "published": "2026-12-18T13:33:32",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "link": "https://news.ycombinator.com/item?id=50962809",
+    "summary": "<p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962809\">https://news.ycombinator.com/item?id=50962809</a></p>\n<p>Points: 550</p>\n<p># Comments: 152</p>",
+    "published": "2026-12-19T08:04:59",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "The irony behind Anna's Archive shutdown",
-    "link": "https://carette.xyz/posts/money_vs_justice/",
-    "summary": "<p>Article URL: <a href=\"https://carette.xyz/posts/money_vs_justice/\">https://carette.xyz/posts/money_vs_justice/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950493\">https://news.ycombinator.com/item?id=50950493</a></p>\n<p>Points: 97</p>\n<p># Comments: 22</p>",
-    "published": "2026-12-18T12:27:33",
+    "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+    "link": "https://opendingo.com/research/2026-11-popular-websites",
+    "summary": "<p>Article URL: <a href=\"https://opendingo.com/research/2026-11-popular-websites\">https://opendingo.com/research/2026-11-popular-websites</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961743\">https://news.ycombinator.com/item?id=50961743</a></p>\n<p>Points: 329</p>\n<p># Comments: 163</p>",
+    "published": "2026-12-19T05:17:10",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Ask HN: Should HN have its own /meet page?",
-    "link": "https://news.ycombinator.com/item?id=50950472",
-    "summary": "<p>meet.hn creator here.<p>With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\".<p>This was important to me then and it's even more important now imho.<p>With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.<p>I seriously think the world is missing out just because HN doesn't have /meet.<p>For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105<p>I'm not aware of every meetup but I'm sure there are plenty more examples.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950472\">https://news.ycombinator.com/item?id=50950472</a></p>\n<p>Points: 121</p>\n<p># Comments: 63</p>",
-    "published": "2026-12-18T12:25:18",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "summary": "<p>Article URL: <a href=\"https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/\">https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961089\">https://news.ycombinator.com/item?id=50961089</a></p>\n<p>Points: 179</p>\n<p># Comments: 24</p>",
+    "published": "2026-12-19T03:32:27",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Everything Is Shit Now",
-    "link": "https://enshittification.peng.ly/",
-    "summary": "<p>Article URL: <a href=\"https://enshittification.peng.ly/\">https://enshittification.peng.ly/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950460\">https://news.ycombinator.com/item?id=50950460</a></p>\n<p>Points: 655</p>\n<p># Comments: 348</p>",
-    "published": "2026-12-18T12:24:05",
+    "title": "Ask HN: How can one help improve open models?",
+    "link": "https://news.ycombinator.com/item?id=50960937",
+    "summary": "<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960937\">https://news.ycombinator.com/item?id=50960937</a></p>\n<p>Points: 326</p>\n<p># Comments: 109</p>",
+    "published": "2026-12-19T03:07:18",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-    "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-    "summary": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm\">https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950255\">https://news.ycombinator.com/item?id=50950255</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-18T12:01:11",
+    "title": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960304\">https://news.ycombinator.com/item?id=50960304</a></p>\n<p>Points: 609</p>\n<p># Comments: 635</p>",
+    "published": "2026-12-19T01:45:19",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "summary": "<p>Article URL: <a href=\"https://weirdware.io/aurora/cyberpunk-performance.html\">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960211\">https://news.ycombinator.com/item?id=50960211</a></p>\n<p>Points: 322</p>\n<p># Comments: 196</p>",
+    "published": "2026-12-19T01:31:44",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "summary": "<p>Article URL: <a href=\"https://modulovalue.com/blog/bugs-in-a-verified-parser/\">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50958822\">https://news.ycombinator.com/item?id=50958822</a></p>\n<p>Points: 516</p>\n<p># Comments: 131</p>",
+    "published": "2026-12-18T23:17:24",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "link": "https://portwatch-vi.xyz/",
+    "summary": "<p>Article URL: <a href=\"https://portwatch-vi.xyz/\">https://portwatch-vi.xyz/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957790\">https://news.ycombinator.com/item?id=50957790</a></p>\n<p>Points: 568</p>\n<p># Comments: 484</p>",
+    "published": "2026-12-18T21:47:17",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Muse Glimmer 1.5",
+    "link": "https://dev.meta.ai/models/muse-glimmer",
+    "summary": "<p><a href=\"https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957517\">https://news.ycombinator.com/item?id=50957517</a></p>\n<p>Points: 635</p>\n<p># Comments: 186</p>",
+    "published": "2026-12-18T21:24:54",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "summary": "<p>Article URL: <a href=\"https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957204\">https://news.ycombinator.com/item?id=50957204</a></p>\n<p>Points: 316</p>\n<p># Comments: 123</p>",
+    "published": "2026-12-18T20:56:56",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "New versions of CockroachDB are going to be closed source",
+    "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "summary": "<p>Article URL: <a href=\"https://www.cockroachlabs.com/blog/source-code-protection/\">https://www.cockroachlabs.com/blog/source-code-protection/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957123\">https://news.ycombinator.com/item?id=50957123</a></p>\n<p>Points: 403</p>\n<p># Comments: 245</p>",
+    "published": "2026-12-18T20:50:26",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+    "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+    "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+    "published": "2026-12-18T20:11:04",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Bongo Cat",
+    "link": "https://bongo.cat/",
+    "summary": "<p>Article URL: <a href=\"https://bongo.cat/\">https://bongo.cat/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956647\">https://news.ycombinator.com/item?id=50956647</a></p>\n<p>Points: 342</p>\n<p># Comments: 66</p>",
+    "published": "2026-12-18T20:06:49",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "link": "https://github.com/V3sr/chonk.cpp",
+    "summary": "<p>Article URL: <a href=\"https://github.com/V3sr/chonk.cpp\">https://github.com/V3sr/chonk.cpp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956530\">https://news.ycombinator.com/item?id=50956530</a></p>\n<p>Points: 363</p>\n<p># Comments: 106</p>",
+    "published": "2026-12-18T19:57:18",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "link": "https://project-elyx.github.io/ATor/",
+    "summary": "<p>Article URL: <a href=\"https://project-elyx.github.io/ATor/\">https://project-elyx.github.io/ATor/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955002\">https://news.ycombinator.com/item?id=50955002</a></p>\n<p>Points: 1303</p>\n<p># Comments: 348</p>",
+    "published": "2026-12-18T18:06:01",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "link": "https://github.com/emberian/swarmholler",
+    "summary": "<p><i>\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"</i></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50954980\">https://news.ycombinator.com/item?id=50954980</a></p>\n<p>Points: 325</p>\n<p># Comments: 26</p>",
+    "published": "2026-12-18T18:04:36",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Gemini Helium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953587\">https://news.ycombinator.com/item?id=50953587</a></p>\n<p>Points: 756</p>\n<p># Comments: 615</p>",
+    "published": "2026-12-18T16:33:12",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Anthropic's Rattle Language",
+    "link": "https://github.com/anthropics/rattle",
+    "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/rattle\">https://github.com/anthropics/rattle</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953345\">https://news.ycombinator.com/item?id=50953345</a></p>\n<p>Points: 730</p>\n<p># Comments: 406</p>",
+    "published": "2026-12-18T16:15:01",
     "source": "Hacker News: Front Page"
   },
   {
     "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
     "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
     "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-    "published": "2026-12-18T11:54:01",
+    "published": "2026-12-18T11:54:02",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "IP address retention by ISPs approved in Germany",
-    "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-    "summary": "<p>Article URL: <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950000\">https://news.ycombinator.com/item?id=50950000</a></p>\n<p>Points: 294</p>\n<p># Comments: 216</p>",
-    "published": "2026-12-18T11:30:32",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "2026: The Most Surprising Year Ever in Tech",
@@ -77,67 +161,11 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-    "link": "https://www.fredrin.com",
-    "summary": "<p>Article URL: <a href=\"https://www.fredrin.com\">https://www.fredrin.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948678\">https://news.ycombinator.com/item?id=50948678</a></p>\n<p>Points: 36</p>\n<p># Comments: 29</p>",
-    "published": "2026-12-18T08:48:20",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "link": "https://hamel.dev/blog/posts/benchmarks/",
-    "summary": "<p>Article URL: <a href=\"https://hamel.dev/blog/posts/benchmarks/\">https://hamel.dev/blog/posts/benchmarks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948647\">https://news.ycombinator.com/item?id=50948647</a></p>\n<p>Points: 255</p>\n<p># Comments: 99</p>",
-    "published": "2026-12-18T08:44:07",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "link": "https://github.com/jonathanmuller/NoModem",
-    "summary": "<p>Article URL: <a href=\"https://github.com/jonathanmuller/NoModem\">https://github.com/jonathanmuller/NoModem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947421\">https://news.ycombinator.com/item?id=50947421</a></p>\n<p>Points: 437</p>\n<p># Comments: 131</p>",
-    "published": "2026-12-18T05:40:48",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-    "link": "https://github.com/web-casa/divemakeup",
-    "summary": "<p>Article URL: <a href=\"https://github.com/web-casa/divemakeup\">https://github.com/web-casa/divemakeup</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947359\">https://news.ycombinator.com/item?id=50947359</a></p>\n<p>Points: 197</p>\n<p># Comments: 93</p>",
-    "published": "2026-12-18T05:30:04",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "The Hacker News community in your city",
-    "link": "https://meet.hn",
-    "summary": "<p>Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https://news.ycombinator.com/item?id=41539125\">https://news.ycombinator.com/item?id=41539125</a> - Sept 2024 (372 comments)</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a></p>\n<p>Points: 623</p>\n<p># Comments: 223</p>",
-    "published": "2026-12-18T04:55:30",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-    "link": "https://www.gr.inc/releases/relic",
-    "summary": "<p>Article URL: <a href=\"https://www.gr.inc/releases/relic\">https://www.gr.inc/releases/relic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946994\">https://news.ycombinator.com/item?id=50946994</a></p>\n<p>Points: 104</p>\n<p># Comments: 39</p>",
-    "published": "2026-12-18T04:32:10",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
     "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
     "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
     "published": "2026-12-18T03:32:43",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "My first hardware project in Shenzhen",
-    "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-    "summary": "<p>Article URL: <a href=\"https://livingmechanisms.com/blog/piaf-in-shenzhen/\">https://livingmechanisms.com/blog/piaf-in-shenzhen/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946561\">https://news.ycombinator.com/item?id=50946561</a></p>\n<p>Points: 183</p>\n<p># Comments: 75</p>",
-    "published": "2026-12-18T03:26:32",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-    "link": "https://arxiv.org/abs/2612.26424",
-    "summary": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.26424\">https://arxiv.org/abs/2612.26424</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946331\">https://news.ycombinator.com/item?id=50946331</a></p>\n<p>Points: 159</p>\n<p># Comments: 43</p>",
-    "published": "2026-12-18T02:53:49",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
@@ -154,13 +182,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Pangram Bounty Claimed",
-    "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "summary": "<p>Article URL: <a href=\"https://www.pangram.com/blog/false-positive-bounty-update-2026\">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944080\">https://news.ycombinator.com/item?id=50944080</a></p>\n<p>Points: 275</p>\n<p># Comments: 217</p>",
-    "published": "2026-12-17T22:46:08",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
     "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
     "summary": "The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.",
@@ -173,13 +194,6 @@
     "summary": "",
     "published": "2026-12-17T21:51:33",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
-    "link": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-    "summary": "<p>Article URL: <a href=\"https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/\">https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942995\">https://news.ycombinator.com/item?id=50942995</a></p>\n<p>Points: 13</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-17T21:25:56",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
@@ -201,13 +215,6 @@
     "summary": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
     "published": "2026-12-17T20:50:30",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "summary": "<p><a href=\"https://cert.europa.eu/publications/security-advisories/2026-029\" rel=\"nofollow\">https://cert.europa.eu/publications/security-advisories/2026...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942394\">https://news.ycombinator.com/item?id=50942394</a></p>\n<p>Points: 423</p>\n<p># Comments: 131</p>",
-    "published": "2026-12-17T20:44:55",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
@@ -301,13 +308,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
-    "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
-    "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
-    "published": "2026-12-16T22:16:56",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
     "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
     "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
@@ -357,13 +357,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-    "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-    "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-    "published": "2026-12-15T13:52:40",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
     "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
     "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
@@ -403,13 +396,6 @@
     "link": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
     "summary": "A dozen people donned leather jackets on Saturday in San Francisco to appear most like Nvidia’s embattled chief executive, a local hero who has become a pop-culture figure. The cash prize was $100.",
     "published": "2026-12-12T23:53:22",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Iran War Could Usher in a New Energy World Order",
-    "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-    "summary": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-    "published": "2026-12-12T10:01:04",
     "source": "NYT > Technology"
   }
 ]
