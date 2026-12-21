@@ -1,142 +1,163 @@
 [
   {
-    "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-    "link": "https://github.com/hitxueliang/cancel-without-pain",
-    "summary": "<p>Article URL: <a href=\"https://github.com/hitxueliang/cancel-without-pain\">https://github.com/hitxueliang/cancel-without-pain</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977377\">https://news.ycombinator.com/item?id=50977377</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-20T14:40:15",
+    "title": "Google Antigravity on Android and iOS",
+    "link": "https://antigravity.google/blog/antigravity-mobile/",
+    "summary": "<p>Article URL: <a href=\"https://antigravity.google/blog/antigravity-mobile/\">https://antigravity.google/blog/antigravity-mobile/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50994007\">https://news.ycombinator.com/item?id=50994007</a></p>\n<p>Points: 13</p>\n<p># Comments: 5</p>",
+    "published": "2026-12-21T17:48:14",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Future of AI",
-    "link": "https://news.ycombinator.com/item?id=50977135",
-    "summary": "<p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977135\">https://news.ycombinator.com/item?id=50977135</a></p>\n<p>Points: 12</p>\n<p># Comments: 10</p>",
-    "published": "2026-12-20T14:12:38",
+    "title": "Ask HN: So, where is all the improvement?",
+    "link": "https://news.ycombinator.com/item?id=50993690",
+    "summary": "<p>Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.<p>So the question is: why is nothing else changing at all?<p>In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years.<p>I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year.<p>I can think of a few reasons for that:<p>1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out.<p>2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\".<p>Or maybe I'm just blind to new features. But mostly I think the main reason is:<p>3. Why should anyone change a product that works?<p>And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are.<p>That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out?<p>What does everybody think?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993690\">https://news.ycombinator.com/item?id=50993690</a></p>\n<p>Points: 20</p>\n<p># Comments: 13</p>",
+    "published": "2026-12-21T17:27:26",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "What RLHF and human in the loop mean",
-    "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-    "summary": "<p>Article URL: <a href=\"https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean\">https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976694\">https://news.ycombinator.com/item?id=50976694</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-20T13:27:42",
+    "title": "Pi Roam",
+    "link": "https://pi.dev/roam",
+    "summary": "<p>Article URL: <a href=\"https://pi.dev/roam\">https://pi.dev/roam</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993391\">https://news.ycombinator.com/item?id=50993391</a></p>\n<p>Points: 228</p>\n<p># Comments: 78</p>",
+    "published": "2026-12-21T17:05:56",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Block Anthropic traffic from your websites",
-    "link": "https://github.com/LEXUGE/robotic",
-    "summary": "<p>Article URL: <a href=\"https://github.com/LEXUGE/robotic\">https://github.com/LEXUGE/robotic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976255\">https://news.ycombinator.com/item?id=50976255</a></p>\n<p>Points: 487</p>\n<p># Comments: 238</p>",
-    "published": "2026-12-20T12:37:23",
+    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+    "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+    "summary": "<p>Article URL: <a href=\"https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993159\">https://news.ycombinator.com/item?id=50993159</a></p>\n<p>Points: 47</p>\n<p># Comments: 34</p>",
+    "published": "2026-12-21T16:49:21",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "summary": "<p>Article URL: <a href=\"https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975635\">https://news.ycombinator.com/item?id=50975635</a></p>\n<p>Points: 242</p>\n<p># Comments: 134</p>",
-    "published": "2026-12-20T11:13:15",
+    "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+    "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+    "summary": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+    "published": "2026-12-21T16:37:33",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+    "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+    "published": "2026-12-21T16:06:32",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "summary": "<p>Article URL: <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50992330\">https://news.ycombinator.com/item?id=50992330</a></p>\n<p>Points: 147</p>\n<p># Comments: 48</p>",
+    "published": "2026-12-21T15:50:02",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-    "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-    "summary": "<p>Article URL: <a href=\"https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388\">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975457\">https://news.ycombinator.com/item?id=50975457</a></p>\n<p>Points: 150</p>\n<p># Comments: 74</p>",
-    "published": "2026-12-20T10:44:11",
+    "title": "The Anti-Singularity",
+    "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+    "summary": "<p>Article URL: <a href=\"https://www.math.columbia.edu/~woit/wordpress/?p=16057\">https://www.math.columbia.edu/~woit/wordpress/?p=16057</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991498\">https://news.ycombinator.com/item?id=50991498</a></p>\n<p>Points: 150</p>\n<p># Comments: 68</p>",
+    "published": "2026-12-21T14:56:45",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "40C3 – Schedule Calendar",
-    "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-    "summary": "<p>Article URL: <a href=\"https://fahrplan.events.ccc.de/congress/2026/fahrplan/\">https://fahrplan.events.ccc.de/congress/2026/fahrplan/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975293\">https://news.ycombinator.com/item?id=50975293</a></p>\n<p>Points: 78</p>\n<p># Comments: 4</p>",
-    "published": "2026-12-20T10:20:00",
+    "title": "I hope Anthropic don’t bring an end to our luck",
+    "link": "https://simmsreeve.com/blog/lucky/",
+    "summary": "<p>Article URL: <a href=\"https://simmsreeve.com/blog/lucky/\">https://simmsreeve.com/blog/lucky/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991352\">https://news.ycombinator.com/item?id=50991352</a></p>\n<p>Points: 757</p>\n<p># Comments: 365</p>",
+    "published": "2026-12-21T14:47:45",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "link": "https://news.ycombinator.com/item?id=50975131",
-    "summary": "<p>Hey HN! I'm John, the solo dev behind Canvas Browser.<p>I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I'm sharing my little experiment: <a href=\"https://canvasbrowser.io\" rel=\"nofollow\">https://canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally.<p>It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<p>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<p>I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<p>I'd love to hear what you think, good or bad!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975131\">https://news.ycombinator.com/item?id=50975131</a></p>\n<p>Points: 167</p>\n<p># Comments: 87</p>",
-    "published": "2026-12-20T09:50:06",
+    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+    "summary": "<p>Article URL: <a href=\"https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/\">https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991112\">https://news.ycombinator.com/item?id=50991112</a></p>\n<p>Points: 152</p>\n<p># Comments: 73</p>",
+    "published": "2026-12-21T14:31:34",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Can Archives Remain Open in the Age of AI?",
-    "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-    "summary": "<p>Article URL: <a href=\"https://publicseminar.org/2026/12/archives-in-the-age-of-ai/\">https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974465\">https://news.ycombinator.com/item?id=50974465</a></p>\n<p>Points: 30</p>\n<p># Comments: 11</p>",
-    "published": "2026-12-20T07:51:46",
+    "title": "Darktable 5.8.0",
+    "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "summary": "<p>Article URL: <a href=\"https://www.darktable.org/2026/12/darktable-5.8.0-released/\">https://www.darktable.org/2026/12/darktable-5.8.0-released/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991037\">https://news.ycombinator.com/item?id=50991037</a></p>\n<p>Points: 165</p>\n<p># Comments: 45</p>",
+    "published": "2026-12-21T14:25:54",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "link": "https://colinhacks.com/essays/typescript-content-mappers",
-    "summary": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p>\n<p>Points: 308</p>\n<p># Comments: 80</p>",
-    "published": "2026-12-20T07:48:49",
+    "title": "OpenAI Voyager",
+    "link": "https://openai.com/index/voyager/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/voyager/\">https://openai.com/index/voyager/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50990681\">https://news.ycombinator.com/item?id=50990681</a></p>\n<p>Points: 401</p>\n<p># Comments: 296</p>",
+    "published": "2026-12-21T13:58:01",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "AMD's Venice SoC: Navigating the Data Canals",
-    "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-    "summary": "<p>Article URL: <a href=\"https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973175\">https://news.ycombinator.com/item?id=50973175</a></p>\n<p>Points: 82</p>\n<p># Comments: 23</p>",
-    "published": "2026-12-20T03:36:13",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics/",
+    "summary": "<p>Article URL: <a href=\"https://openai.com/index/gpt-ada-physics/\">https://openai.com/index/gpt-ada-physics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50990663\">https://news.ycombinator.com/item?id=50990663</a></p>\n<p>Points: 243</p>\n<p># Comments: 67</p>",
+    "published": "2026-12-21T13:56:21",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-    "link": "https://github.com/gianklug/esp-dect",
-    "summary": "<p>Article URL: <a href=\"https://github.com/gianklug/esp-dect\">https://github.com/gianklug/esp-dect</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972864\">https://news.ycombinator.com/item?id=50972864</a></p>\n<p>Points: 126</p>\n<p># Comments: 43</p>",
-    "published": "2026-12-20T02:43:03",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "summary": "<p>Article URL: <a href=\"https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\">https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989948\">https://news.ycombinator.com/item?id=50989948</a></p>\n<p>Points: 241</p>\n<p># Comments: 79</p>",
+    "published": "2026-12-21T12:54:46",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "summary": "<p><a href=\"https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/82134501e62799757b9ca899...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972208\">https://news.ycombinator.com/item?id=50972208</a></p>\n<p>Points: 320</p>\n<p># Comments: 249</p>",
-    "published": "2026-12-20T00:59:15",
+    "title": "I am not afraid for the future of mathematics",
+    "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+    "summary": "<p>Article URL: <a href=\"https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/\">https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989626\">https://news.ycombinator.com/item?id=50989626</a></p>\n<p>Points: 120</p>\n<p># Comments: 101</p>",
+    "published": "2026-12-21T12:25:03",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Don't pay Claude API rates",
-    "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "summary": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p>\n<p>Points: 875</p>\n<p># Comments: 398</p>",
-    "published": "2026-12-19T22:47:07",
+    "title": "Meta Spies on Muse Conversations",
+    "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "summary": "<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html\">https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989599\">https://news.ycombinator.com/item?id=50989599</a></p>\n<p>Points: 351</p>\n<p># Comments: 118</p>",
+    "published": "2026-12-21T12:23:01",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-    "link": "https://news.ycombinator.com/item?id=50968353",
-    "summary": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 1643</p>\n<p># Comments: 494</p>",
-    "published": "2026-12-19T18:29:30",
+    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "link": "https://actionmeshv2.rsabathier.com/",
+    "summary": "<p>Article URL: <a href=\"https://actionmeshv2.rsabathier.com/\">https://actionmeshv2.rsabathier.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989370\">https://news.ycombinator.com/item?id=50989370</a></p>\n<p>Points: 119</p>\n<p># Comments: 20</p>",
+    "published": "2026-12-21T12:01:44",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "1Password to stop using Linux devices after fake job interview led to breach",
-    "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-    "summary": "<p>Article URL: <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965782\">https://news.ycombinator.com/item?id=50965782</a></p>\n<p>Points: 421</p>\n<p># Comments: 378</p>",
-    "published": "2026-12-19T15:15:45",
+    "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+    "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+    "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+    "published": "2026-12-21T10:00:38",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Working on Servo and improving the web platform for everyone",
+    "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "summary": "<p>Article URL: <a href=\"https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/\">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50988234\">https://news.ycombinator.com/item?id=50988234</a></p>\n<p>Points: 357</p>\n<p># Comments: 112</p>",
+    "published": "2026-12-21T09:47:28",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-    "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-    "summary": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html\">https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965336\">https://news.ycombinator.com/item?id=50965336</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-19T14:32:01",
+    "title": "Not a great way for paying back what you learned from others",
+    "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/arthurmensch/status/2134902728568774739\">https://twitter.com/arthurmensch/status/2134902728568774739</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50988103\">https://news.ycombinator.com/item?id=50988103</a></p>\n<p>Points: 1197</p>\n<p># Comments: 487</p>",
+    "published": "2026-12-21T09:32:34",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-    "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-    "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=t78lDbjub_c\">https://www.youtube.com/watch?v=t78lDbjub_c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965179\">https://news.ycombinator.com/item?id=50965179</a></p>\n<p>Points: 21</p>\n<p># Comments: 0</p>",
-    "published": "2026-12-19T14:15:53",
+    "title": "Free the Firmware",
+    "link": "https://freethefirmware.org/",
+    "summary": "<p>Article URL: <a href=\"https://freethefirmware.org/\">https://freethefirmware.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50987260\">https://news.ycombinator.com/item?id=50987260</a></p>\n<p>Points: 139</p>\n<p># Comments: 45</p>",
+    "published": "2026-12-21T07:45:21",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "What code looks like when you're blind",
-    "link": "https://quin.fyi/posts/what-code-looks-like.html",
-    "summary": "<p>Article URL: <a href=\"https://quin.fyi/posts/what-code-looks-like.html\">https://quin.fyi/posts/what-code-looks-like.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965110\">https://news.ycombinator.com/item?id=50965110</a></p>\n<p>Points: 433</p>\n<p># Comments: 53</p>",
-    "published": "2026-12-19T14:10:05",
+    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+    "link": "https://words.filippo.io/yubikey-agent-pqc/",
+    "summary": "<p>Article URL: <a href=\"https://words.filippo.io/yubikey-agent-pqc/\">https://words.filippo.io/yubikey-agent-pqc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984249\">https://news.ycombinator.com/item?id=50984249</a></p>\n<p>Points: 194</p>\n<p># Comments: 36</p>",
+    "published": "2026-12-21T01:59:29",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "link": "https://twitter.com/mark_k/status/2134189805395120497",
-    "summary": "<p>See also <a href=\"https://twitter.com/ylecun/status/2134295429923676256\" rel=\"nofollow\">https://twitter.com/ylecun/status/2134295429923676256</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p>\n<p>Points: 2654</p>\n<p># Comments: 884</p>",
-    "published": "2026-12-19T14:06:24",
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "summary": "<p>Article URL: <a href=\"https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\">https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983461\">https://news.ycombinator.com/item?id=50983461</a></p>\n<p>Points: 284</p>\n<p># Comments: 112</p>",
+    "published": "2026-12-21T00:22:16",
     "source": "Hacker News: Front Page"
   },
   {
@@ -147,24 +168,10 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-    "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-    "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-    "published": "2026-12-18T11:54:02",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "2026: The Most Surprising Year Ever in Tech",
     "link": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html",
     "summary": "“This time last year, the Riemann theorem was merely a hypothesis.”",
     "published": "2026-12-18T11:00:19",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-    "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-    "summary": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
-    "published": "2026-12-18T03:32:43",
     "source": "NYT > Technology"
   },
   {
@@ -350,45 +357,10 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-    "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-    "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-    "published": "2026-12-15T13:59:21",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-    "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-    "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-    "published": "2026-12-15T11:03:14",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
     "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
     "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
     "published": "2026-12-15T02:29:27",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "The Deepening Challenges Facing A.I. Data Center Companies",
-    "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-    "summary": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-    "published": "2026-12-14T16:04:10",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-    "link": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-    "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
-    "published": "2026-12-14T15:49:50",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-    "link": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-    "summary": "The report is intended to guide the development of A.I. safety regulations for children.",
-    "published": "2026-12-14T00:00:05",
     "source": "NYT > Technology"
   }
 ]
