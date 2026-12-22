@@ -1,31 +1,157 @@
 [
   {
-    "title": "Google Antigravity on Android and iOS",
-    "link": "https://antigravity.google/blog/antigravity-mobile/",
-    "summary": "<p>Article URL: <a href=\"https://antigravity.google/blog/antigravity-mobile/\">https://antigravity.google/blog/antigravity-mobile/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50994007\">https://news.ycombinator.com/item?id=50994007</a></p>\n<p>Points: 13</p>\n<p># Comments: 5</p>",
-    "published": "2026-12-21T17:48:14",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "link": "https://mistral.ai/news/mistral-discovery/",
+    "summary": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-discovery/\">https://mistral.ai/news/mistral-discovery/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008586\">https://news.ycombinator.com/item?id=51008586</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-22T15:58:09",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Ask HN: So, where is all the improvement?",
-    "link": "https://news.ycombinator.com/item?id=50993690",
-    "summary": "<p>Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.<p>So the question is: why is nothing else changing at all?<p>In the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years.<p>I kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year.<p>I can think of a few reasons for that:<p>1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out.<p>2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\".<p>Or maybe I'm just blind to new features. But mostly I think the main reason is:<p>3. Why should anyone change a product that works?<p>And I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are.<p>That begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out?<p>What does everybody think?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993690\">https://news.ycombinator.com/item?id=50993690</a></p>\n<p>Points: 20</p>\n<p># Comments: 13</p>",
-    "published": "2026-12-21T17:27:26",
+    "title": "Endometriosis: A Cancer-Like Phenomenon",
+    "link": "https://www.intechopen.com/chapters/1241764",
+    "summary": "<p>Article URL: <a href=\"https://www.intechopen.com/chapters/1241764\">https://www.intechopen.com/chapters/1241764</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006911\">https://news.ycombinator.com/item?id=51006911</a></p>\n<p>Points: 226</p>\n<p># Comments: 55</p>",
+    "published": "2026-12-22T14:08:25",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Pi Roam",
-    "link": "https://pi.dev/roam",
-    "summary": "<p>Article URL: <a href=\"https://pi.dev/roam\">https://pi.dev/roam</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993391\">https://news.ycombinator.com/item?id=50993391</a></p>\n<p>Points: 228</p>\n<p># Comments: 78</p>",
-    "published": "2026-12-21T17:05:56",
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "link": "https://apollo.rokas.dev/",
+    "summary": "<p>Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.<p>Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues. It was an interesting idea that I wanted to revive.<p>It was difficult to find live voice streams that are calm enough not to distract and can also be licensed. I'm based in the UK where restreaming radio not meant for you can also be a legal offence. I looked at airport, police, marine and taxi radio and tried computer-generated voices before settling on NASA's recordings.<p>During Apollo 11 NASA recorded Mission Control's internal voice channels on tapes. The University of Texas at Dallas digitised them and they're available on the Internet Archive. I took some of these recordings and cut them into short clips, using Silero VAD to find the speech and Whisper to transcribe it, both running locally on my macbook. I also removed some of the hum and buzz, dropped a tape with lots of echo and filtered out clips where someone is named.<p>The music is generated live in your browser with just Javascript and Web Audio API without prerecorded loops and AI. There's a default ambient mode which plays long chords with the mood changing every 10-20 minutes and an experimental lofi mode with 3-5 minute tracks.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006898\">https://news.ycombinator.com/item?id=51006898</a></p>\n<p>Points: 15</p>\n<p># Comments: 12</p>",
+    "published": "2026-12-22T14:07:34",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-    "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-    "summary": "<p>Article URL: <a href=\"https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993159\">https://news.ycombinator.com/item?id=50993159</a></p>\n<p>Points: 47</p>\n<p># Comments: 34</p>",
-    "published": "2026-12-21T16:49:21",
+    "title": "Linux on Apple Silicon M1-M6",
+    "link": "https://aurorasilicon.org/",
+    "summary": "<p>Article URL: <a href=\"https://aurorasilicon.org/\">https://aurorasilicon.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006486\">https://news.ycombinator.com/item?id=51006486</a></p>\n<p>Points: 369</p>\n<p># Comments: 231</p>",
+    "published": "2026-12-22T13:38:26",
     "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "link": "https://lwn.net/Articles/1115634/",
+    "summary": "<p>Article URL: <a href=\"https://lwn.net/Articles/1115634/\">https://lwn.net/Articles/1115634/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006467\">https://news.ycombinator.com/item?id=51006467</a></p>\n<p>Points: 46</p>\n<p># Comments: 17</p>",
+    "published": "2026-12-22T13:37:05",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A Language Model Built by Hand",
+    "link": "https://www.vals.ai/research/hand-built-language-model",
+    "summary": "<p>Article URL: <a href=\"https://www.vals.ai/research/hand-built-language-model\">https://www.vals.ai/research/hand-built-language-model</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005287\">https://news.ycombinator.com/item?id=51005287</a></p>\n<p>Points: 64</p>\n<p># Comments: 20</p>",
+    "published": "2026-12-22T11:50:33",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "link": "https://developer.bosch-homecomfortgroup.com/",
+    "summary": "<p>Article URL: <a href=\"https://developer.bosch-homecomfortgroup.com/\">https://developer.bosch-homecomfortgroup.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005157\">https://news.ycombinator.com/item?id=51005157</a></p>\n<p>Points: 252</p>\n<p># Comments: 127</p>",
+    "published": "2026-12-22T11:36:06",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A Little Gift: Inboxctl",
+    "link": "https://xlii.space/eng/little-gift-inboxctl/",
+    "summary": "<p>Article URL: <a href=\"https://xlii.space/eng/little-gift-inboxctl/\">https://xlii.space/eng/little-gift-inboxctl/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004507\">https://news.ycombinator.com/item?id=51004507</a></p>\n<p>Points: 81</p>\n<p># Comments: 37</p>",
+    "published": "2026-12-22T10:27:33",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Astra Refuses to Write Code",
+    "link": "https://news.ycombinator.com/item?id=51004152",
+    "summary": "<p>This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.\nIt refused.\nAfter four months of working together, this is where we are today.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004152\">https://news.ycombinator.com/item?id=51004152</a></p>\n<p>Points: 238</p>\n<p># Comments: 100</p>",
+    "published": "2026-12-22T09:46:26",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "link": "https://news.ycombinator.com/item?id=51004044",
+    "summary": "<p>Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004044\">https://news.ycombinator.com/item?id=51004044</a></p>\n<p>Points: 964</p>\n<p># Comments: 422</p>",
+    "published": "2026-12-22T09:36:14",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "I'm canceling my Anthropic Max subscription",
+    "link": "https://news.ycombinator.com/item?id=51002983",
+    "summary": "<p>In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002983\">https://news.ycombinator.com/item?id=51002983</a></p>\n<p>Points: 1043</p>\n<p># Comments: 276</p>",
+    "published": "2026-12-22T07:34:38",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Zotero 11",
+    "link": "https://www.zotero.org/blog/zotero-11/",
+    "summary": "<p>Article URL: <a href=\"https://www.zotero.org/blog/zotero-11/\">https://www.zotero.org/blog/zotero-11/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002970\">https://news.ycombinator.com/item?id=51002970</a></p>\n<p>Points: 131</p>\n<p># Comments: 15</p>",
+    "published": "2026-12-22T07:32:58",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "link": "https://news.ycombinator.com/item?id=51002896",
+    "summary": "<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002896\">https://news.ycombinator.com/item?id=51002896</a></p>\n<p>Points: 843</p>\n<p># Comments: 370</p>",
+    "published": "2026-12-22T07:21:28",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "summary": "<p>Article URL: <a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002442\">https://news.ycombinator.com/item?id=51002442</a></p>\n<p>Points: 1338</p>\n<p># Comments: 396</p>",
+    "published": "2026-12-22T06:05:14",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+    "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+    "summary": "<p>Article URL: <a href=\"https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks\">https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002321\">https://news.ycombinator.com/item?id=51002321</a></p>\n<p>Points: 205</p>\n<p># Comments: 49</p>",
+    "published": "2026-12-22T05:48:35",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A map of almost 40k places in the US that have been renamed",
+    "link": "https://www.beautifulpublicdata.com/places-renamed/",
+    "summary": "<p>Article URL: <a href=\"https://www.beautifulpublicdata.com/places-renamed/\">https://www.beautifulpublicdata.com/places-renamed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001011\">https://news.ycombinator.com/item?id=51001011</a></p>\n<p>Points: 60</p>\n<p># Comments: 66</p>",
+    "published": "2026-12-22T02:39:45",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "link": "https://news.ycombinator.com/item?id=51000903",
+    "summary": "<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>\"Opus 5.6's safeguards stopped the response above\"</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000903\">https://news.ycombinator.com/item?id=51000903</a></p>\n<p>Points: 722</p>\n<p># Comments: 113</p>",
+    "published": "2026-12-22T02:25:42",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "summary": "<p>Article URL: <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000839\">https://news.ycombinator.com/item?id=51000839</a></p>\n<p>Points: 1025</p>\n<p># Comments: 506</p>",
+    "published": "2026-12-22T02:18:16",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Kimi K3.2 Flash",
+    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "summary": "<p>Article URL: <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000756\">https://news.ycombinator.com/item?id=51000756</a></p>\n<p>Points: 817</p>\n<p># Comments: 153</p>",
+    "published": "2026-12-22T02:10:43",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "summary": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/21/claude-5-6/\">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999634\">https://news.ycombinator.com/item?id=50999634</a></p>\n<p>Points: 637</p>\n<p># Comments: 97</p>",
+    "published": "2026-12-22T00:09:39",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+    "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+    "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+    "published": "2026-12-21T19:31:59",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+    "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+    "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+    "published": "2026-12-21T18:47:32",
+    "source": "NYT > Technology"
   },
   {
     "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
@@ -38,133 +164,14 @@
     "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
     "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
     "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-    "published": "2026-12-21T16:06:32",
+    "published": "2026-12-21T16:06:33",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-    "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "summary": "<p>Article URL: <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50992330\">https://news.ycombinator.com/item?id=50992330</a></p>\n<p>Points: 147</p>\n<p># Comments: 48</p>",
-    "published": "2026-12-21T15:50:02",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "The Anti-Singularity",
-    "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-    "summary": "<p>Article URL: <a href=\"https://www.math.columbia.edu/~woit/wordpress/?p=16057\">https://www.math.columbia.edu/~woit/wordpress/?p=16057</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991498\">https://news.ycombinator.com/item?id=50991498</a></p>\n<p>Points: 150</p>\n<p># Comments: 68</p>",
-    "published": "2026-12-21T14:56:45",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "I hope Anthropic don’t bring an end to our luck",
-    "link": "https://simmsreeve.com/blog/lucky/",
-    "summary": "<p>Article URL: <a href=\"https://simmsreeve.com/blog/lucky/\">https://simmsreeve.com/blog/lucky/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991352\">https://news.ycombinator.com/item?id=50991352</a></p>\n<p>Points: 757</p>\n<p># Comments: 365</p>",
-    "published": "2026-12-21T14:47:45",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-    "summary": "<p>Article URL: <a href=\"https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/\">https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991112\">https://news.ycombinator.com/item?id=50991112</a></p>\n<p>Points: 152</p>\n<p># Comments: 73</p>",
-    "published": "2026-12-21T14:31:34",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Darktable 5.8.0",
-    "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-    "summary": "<p>Article URL: <a href=\"https://www.darktable.org/2026/12/darktable-5.8.0-released/\">https://www.darktable.org/2026/12/darktable-5.8.0-released/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991037\">https://news.ycombinator.com/item?id=50991037</a></p>\n<p>Points: 165</p>\n<p># Comments: 45</p>",
-    "published": "2026-12-21T14:25:54",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "OpenAI Voyager",
-    "link": "https://openai.com/index/voyager/",
-    "summary": "<p>Article URL: <a href=\"https://openai.com/index/voyager/\">https://openai.com/index/voyager/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50990681\">https://news.ycombinator.com/item?id=50990681</a></p>\n<p>Points: 401</p>\n<p># Comments: 296</p>",
-    "published": "2026-12-21T13:58:01",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-    "link": "https://openai.com/index/gpt-ada-physics/",
-    "summary": "<p>Article URL: <a href=\"https://openai.com/index/gpt-ada-physics/\">https://openai.com/index/gpt-ada-physics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50990663\">https://news.ycombinator.com/item?id=50990663</a></p>\n<p>Points: 243</p>\n<p># Comments: 67</p>",
-    "published": "2026-12-21T13:56:21",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-    "summary": "<p>Article URL: <a href=\"https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds\">https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989948\">https://news.ycombinator.com/item?id=50989948</a></p>\n<p>Points: 241</p>\n<p># Comments: 79</p>",
-    "published": "2026-12-21T12:54:46",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "I am not afraid for the future of mathematics",
-    "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-    "summary": "<p>Article URL: <a href=\"https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/\">https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989626\">https://news.ycombinator.com/item?id=50989626</a></p>\n<p>Points: 120</p>\n<p># Comments: 101</p>",
-    "published": "2026-12-21T12:25:03",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Meta Spies on Muse Conversations",
-    "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-    "summary": "<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html\">https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989599\">https://news.ycombinator.com/item?id=50989599</a></p>\n<p>Points: 351</p>\n<p># Comments: 118</p>",
-    "published": "2026-12-21T12:23:01",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-    "link": "https://actionmeshv2.rsabathier.com/",
-    "summary": "<p>Article URL: <a href=\"https://actionmeshv2.rsabathier.com/\">https://actionmeshv2.rsabathier.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50989370\">https://news.ycombinator.com/item?id=50989370</a></p>\n<p>Points: 119</p>\n<p># Comments: 20</p>",
-    "published": "2026-12-21T12:01:44",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
     "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
     "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
     "published": "2026-12-21T10:00:38",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Working on Servo and improving the web platform for everyone",
-    "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-    "summary": "<p>Article URL: <a href=\"https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/\">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50988234\">https://news.ycombinator.com/item?id=50988234</a></p>\n<p>Points: 357</p>\n<p># Comments: 112</p>",
-    "published": "2026-12-21T09:47:28",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Not a great way for paying back what you learned from others",
-    "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/arthurmensch/status/2134902728568774739\">https://twitter.com/arthurmensch/status/2134902728568774739</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50988103\">https://news.ycombinator.com/item?id=50988103</a></p>\n<p>Points: 1197</p>\n<p># Comments: 487</p>",
-    "published": "2026-12-21T09:32:34",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Free the Firmware",
-    "link": "https://freethefirmware.org/",
-    "summary": "<p>Article URL: <a href=\"https://freethefirmware.org/\">https://freethefirmware.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50987260\">https://news.ycombinator.com/item?id=50987260</a></p>\n<p>Points: 139</p>\n<p># Comments: 45</p>",
-    "published": "2026-12-21T07:45:21",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-    "link": "https://words.filippo.io/yubikey-agent-pqc/",
-    "summary": "<p>Article URL: <a href=\"https://words.filippo.io/yubikey-agent-pqc/\">https://words.filippo.io/yubikey-agent-pqc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984249\">https://news.ycombinator.com/item?id=50984249</a></p>\n<p>Points: 194</p>\n<p># Comments: 36</p>",
-    "published": "2026-12-21T01:59:29",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-    "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-    "summary": "<p>Article URL: <a href=\"https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens\">https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983461\">https://news.ycombinator.com/item?id=50983461</a></p>\n<p>Points: 284</p>\n<p># Comments: 112</p>",
-    "published": "2026-12-21T00:22:16",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-    "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-    "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-    "published": "2026-12-18T20:11:04",
     "source": "NYT > Technology"
   },
   {
@@ -354,13 +361,6 @@
     "link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
     "summary": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
     "published": "2026-12-15T17:23:10",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-    "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-    "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
-    "published": "2026-12-15T02:29:27",
     "source": "NYT > Technology"
   }
 ]
