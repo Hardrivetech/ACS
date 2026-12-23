@@ -1,143 +1,192 @@
 [
   {
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "link": "https://mistral.ai/news/mistral-discovery/",
-    "summary": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-discovery/\">https://mistral.ai/news/mistral-discovery/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008586\">https://news.ycombinator.com/item?id=51008586</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-22T15:58:09",
+    "title": "Season’s Greetings! With an Assist From A.I.",
+    "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+    "summary": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+    "published": "2026-12-23T15:44:54",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "GLM-5.4 Weights Released",
+    "link": "https://huggingface.co/zai-org/GLM-5.4",
+    "summary": "<p>Article URL: <a href=\"https://huggingface.co/zai-org/GLM-5.4\">https://huggingface.co/zai-org/GLM-5.4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023701\">https://news.ycombinator.com/item?id=51023701</a></p>\n<p>Points: 146</p>\n<p># Comments: 28</p>",
+    "published": "2026-12-23T14:42:01",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Endometriosis: A Cancer-Like Phenomenon",
-    "link": "https://www.intechopen.com/chapters/1241764",
-    "summary": "<p>Article URL: <a href=\"https://www.intechopen.com/chapters/1241764\">https://www.intechopen.com/chapters/1241764</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006911\">https://news.ycombinator.com/item?id=51006911</a></p>\n<p>Points: 226</p>\n<p># Comments: 55</p>",
-    "published": "2026-12-22T14:08:25",
+    "title": "Calgary Compression Challenge",
+    "link": "https://mattmahoney.net/dc/calgary.html",
+    "summary": "<p>Article URL: <a href=\"https://mattmahoney.net/dc/calgary.html\">https://mattmahoney.net/dc/calgary.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023585\">https://news.ycombinator.com/item?id=51023585</a></p>\n<p>Points: 15</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-23T14:32:22",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-    "link": "https://apollo.rokas.dev/",
-    "summary": "<p>Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.<p>Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues. It was an interesting idea that I wanted to revive.<p>It was difficult to find live voice streams that are calm enough not to distract and can also be licensed. I'm based in the UK where restreaming radio not meant for you can also be a legal offence. I looked at airport, police, marine and taxi radio and tried computer-generated voices before settling on NASA's recordings.<p>During Apollo 11 NASA recorded Mission Control's internal voice channels on tapes. The University of Texas at Dallas digitised them and they're available on the Internet Archive. I took some of these recordings and cut them into short clips, using Silero VAD to find the speech and Whisper to transcribe it, both running locally on my macbook. I also removed some of the hum and buzz, dropped a tape with lots of echo and filtered out clips where someone is named.<p>The music is generated live in your browser with just Javascript and Web Audio API without prerecorded loops and AI. There's a default ambient mode which plays long chords with the mood changing every 10-20 minutes and an experimental lofi mode with 3-5 minute tracks.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006898\">https://news.ycombinator.com/item?id=51006898</a></p>\n<p>Points: 15</p>\n<p># Comments: 12</p>",
-    "published": "2026-12-22T14:07:34",
+    "title": "What Claude 3D Builds produces",
+    "link": "https://compilecad.com/claude-3d-builds",
+    "summary": "<p>Article URL: <a href=\"https://compilecad.com/claude-3d-builds\">https://compilecad.com/claude-3d-builds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023248\">https://news.ycombinator.com/item?id=51023248</a></p>\n<p>Points: 19</p>\n<p># Comments: 15</p>",
+    "published": "2026-12-23T14:08:29",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Linux on Apple Silicon M1-M6",
-    "link": "https://aurorasilicon.org/",
-    "summary": "<p>Article URL: <a href=\"https://aurorasilicon.org/\">https://aurorasilicon.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006486\">https://news.ycombinator.com/item?id=51006486</a></p>\n<p>Points: 369</p>\n<p># Comments: 231</p>",
-    "published": "2026-12-22T13:38:26",
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "link": "https://yle.fi/a/74-20263893",
+    "summary": "<p>Article URL: <a href=\"https://yle.fi/a/74-20263893\">https://yle.fi/a/74-20263893</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51023153\">https://news.ycombinator.com/item?id=51023153</a></p>\n<p>Points: 23</p>\n<p># Comments: 6</p>",
+    "published": "2026-12-23T14:00:19",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-    "link": "https://lwn.net/Articles/1115634/",
-    "summary": "<p>Article URL: <a href=\"https://lwn.net/Articles/1115634/\">https://lwn.net/Articles/1115634/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006467\">https://news.ycombinator.com/item?id=51006467</a></p>\n<p>Points: 46</p>\n<p># Comments: 17</p>",
-    "published": "2026-12-22T13:37:05",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "link": "https://github.com/erfanzar/inferrex",
+    "summary": "<p>Article URL: <a href=\"https://github.com/erfanzar/inferrex\">https://github.com/erfanzar/inferrex</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022963\">https://news.ycombinator.com/item?id=51022963</a></p>\n<p>Points: 117</p>\n<p># Comments: 20</p>",
+    "published": "2026-12-23T13:43:24",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "A Language Model Built by Hand",
-    "link": "https://www.vals.ai/research/hand-built-language-model",
-    "summary": "<p>Article URL: <a href=\"https://www.vals.ai/research/hand-built-language-model\">https://www.vals.ai/research/hand-built-language-model</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005287\">https://news.ycombinator.com/item?id=51005287</a></p>\n<p>Points: 64</p>\n<p># Comments: 20</p>",
-    "published": "2026-12-22T11:50:33",
+    "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+    "link": "https://sunfield.dev/alexandria",
+    "summary": "<p>Article URL: <a href=\"https://sunfield.dev/alexandria\">https://sunfield.dev/alexandria</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022771\">https://news.ycombinator.com/item?id=51022771</a></p>\n<p>Points: 16</p>\n<p># Comments: 8</p>",
+    "published": "2026-12-23T13:25:58",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Bosch launches official heat pump APIs for local and remote access",
-    "link": "https://developer.bosch-homecomfortgroup.com/",
-    "summary": "<p>Article URL: <a href=\"https://developer.bosch-homecomfortgroup.com/\">https://developer.bosch-homecomfortgroup.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51005157\">https://news.ycombinator.com/item?id=51005157</a></p>\n<p>Points: 252</p>\n<p># Comments: 127</p>",
-    "published": "2026-12-22T11:36:06",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "summary": "<p>Article URL: <a href=\"https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html\">https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022703\">https://news.ycombinator.com/item?id=51022703</a></p>\n<p>Points: 186</p>\n<p># Comments: 61</p>",
+    "published": "2026-12-23T13:19:20",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "A Little Gift: Inboxctl",
-    "link": "https://xlii.space/eng/little-gift-inboxctl/",
-    "summary": "<p>Article URL: <a href=\"https://xlii.space/eng/little-gift-inboxctl/\">https://xlii.space/eng/little-gift-inboxctl/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004507\">https://news.ycombinator.com/item?id=51004507</a></p>\n<p>Points: 81</p>\n<p># Comments: 37</p>",
-    "published": "2026-12-22T10:27:33",
+    "title": "Undocumented Hacker News Features",
+    "link": "https://github.com/minimaxir/hacker-news-undocumented",
+    "summary": "<p>Article URL: <a href=\"https://github.com/minimaxir/hacker-news-undocumented\">https://github.com/minimaxir/hacker-news-undocumented</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022690\">https://news.ycombinator.com/item?id=51022690</a></p>\n<p>Points: 299</p>\n<p># Comments: 87</p>",
+    "published": "2026-12-23T13:18:34",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Astra Refuses to Write Code",
-    "link": "https://news.ycombinator.com/item?id=51004152",
-    "summary": "<p>This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.\nIt refused.\nAfter four months of working together, this is where we are today.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004152\">https://news.ycombinator.com/item?id=51004152</a></p>\n<p>Points: 238</p>\n<p># Comments: 100</p>",
-    "published": "2026-12-22T09:46:26",
+    "title": "Making sense of Anthropic's crypto dump",
+    "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+    "summary": "<p>Article URL: <a href=\"https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\">https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022452\">https://news.ycombinator.com/item?id=51022452</a></p>\n<p>Points: 60</p>\n<p># Comments: 16</p>",
+    "published": "2026-12-23T12:58:14",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "link": "https://news.ycombinator.com/item?id=51004044",
-    "summary": "<p>Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004044\">https://news.ycombinator.com/item?id=51004044</a></p>\n<p>Points: 964</p>\n<p># Comments: 422</p>",
-    "published": "2026-12-22T09:36:14",
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "summary": "<p>Article URL: <a href=\"https://spectrum.ieee.org/fully-implantable-cochlear-implant-device\">https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022222\">https://news.ycombinator.com/item?id=51022222</a></p>\n<p>Points: 45</p>\n<p># Comments: 26</p>",
+    "published": "2026-12-23T12:36:47",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "I'm canceling my Anthropic Max subscription",
-    "link": "https://news.ycombinator.com/item?id=51002983",
-    "summary": "<p>In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002983\">https://news.ycombinator.com/item?id=51002983</a></p>\n<p>Points: 1043</p>\n<p># Comments: 276</p>",
-    "published": "2026-12-22T07:34:38",
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "summary": "<p>Article URL: <a href=\"https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes\">https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022194\">https://news.ycombinator.com/item?id=51022194</a></p>\n<p>Points: 54</p>\n<p># Comments: 3</p>",
+    "published": "2026-12-23T12:33:51",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Zotero 11",
-    "link": "https://www.zotero.org/blog/zotero-11/",
-    "summary": "<p>Article URL: <a href=\"https://www.zotero.org/blog/zotero-11/\">https://www.zotero.org/blog/zotero-11/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002970\">https://news.ycombinator.com/item?id=51002970</a></p>\n<p>Points: 131</p>\n<p># Comments: 15</p>",
-    "published": "2026-12-22T07:32:58",
+    "title": "Building a Flying Whale",
+    "link": "https://uzupan.com/projects/flying-whale/",
+    "summary": "<p>Article URL: <a href=\"https://uzupan.com/projects/flying-whale/\">https://uzupan.com/projects/flying-whale/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021960\">https://news.ycombinator.com/item?id=51021960</a></p>\n<p>Points: 23</p>\n<p># Comments: 7</p>",
+    "published": "2026-12-23T12:14:13",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Ask HN: Where did you move to from Claude Code",
-    "link": "https://news.ycombinator.com/item?id=51002896",
-    "summary": "<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002896\">https://news.ycombinator.com/item?id=51002896</a></p>\n<p>Points: 843</p>\n<p># Comments: 370</p>",
-    "published": "2026-12-22T07:21:28",
+    "title": "Show HN: Cubicles",
+    "link": "https://karimmaassen.com/cubicles/",
+    "summary": "<p>A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021826\">https://news.ycombinator.com/item?id=51021826</a></p>\n<p>Points: 39</p>\n<p># Comments: 19</p>",
+    "published": "2026-12-23T11:58:33",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "summary": "<p>Article URL: <a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002442\">https://news.ycombinator.com/item?id=51002442</a></p>\n<p>Points: 1338</p>\n<p># Comments: 396</p>",
-    "published": "2026-12-22T06:05:14",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "link": "https://news.ycombinator.com/item?id=51021542",
+    "summary": "<p>It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021542\">https://news.ycombinator.com/item?id=51021542</a></p>\n<p>Points: 106</p>\n<p># Comments: 80</p>",
+    "published": "2026-12-23T11:29:39",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-    "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-    "summary": "<p>Article URL: <a href=\"https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks\">https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002321\">https://news.ycombinator.com/item?id=51002321</a></p>\n<p>Points: 205</p>\n<p># Comments: 49</p>",
-    "published": "2026-12-22T05:48:35",
+    "title": "How the Clipboard Works (2022)",
+    "link": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+    "summary": "<p>Article URL: <a href=\"https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/\">https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021098\">https://news.ycombinator.com/item?id=51021098</a></p>\n<p>Points: 58</p>\n<p># Comments: 10</p>",
+    "published": "2026-12-23T10:34:21",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "A map of almost 40k places in the US that have been renamed",
-    "link": "https://www.beautifulpublicdata.com/places-renamed/",
-    "summary": "<p>Article URL: <a href=\"https://www.beautifulpublicdata.com/places-renamed/\">https://www.beautifulpublicdata.com/places-renamed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001011\">https://news.ycombinator.com/item?id=51001011</a></p>\n<p>Points: 60</p>\n<p># Comments: 66</p>",
-    "published": "2026-12-22T02:39:45",
+    "title": "Inside Elon Musk’s Relationship With Jensen Huang",
+    "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+    "summary": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
+    "published": "2026-12-23T10:02:40",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Are We Starting to Talk Like Chatbots?",
+    "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+    "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
+    "published": "2026-12-23T10:02:16",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Have We Reached the End of Normal?",
+    "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+    "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+    "published": "2026-12-23T10:01:49",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "The Langlands Lab",
+    "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+    "summary": "<p>Article URL: <a href=\"https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/\">https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020661\">https://news.ycombinator.com/item?id=51020661</a></p>\n<p>Points: 114</p>\n<p># Comments: 51</p>",
+    "published": "2026-12-23T09:36:47",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-    "link": "https://news.ycombinator.com/item?id=51000903",
-    "summary": "<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>\"Opus 5.6's safeguards stopped the response above\"</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000903\">https://news.ycombinator.com/item?id=51000903</a></p>\n<p>Points: 722</p>\n<p># Comments: 113</p>",
-    "published": "2026-12-22T02:25:42",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "link": "https://news.ycombinator.com/item?id=51020354",
+    "summary": "<p>I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.<p>Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains!<p>But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control.<p>Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices.<p>Now only the \"safe\" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run.<p>But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict...<p>And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours.<p>Refusals in chat will eventually become refusals of access to computers and the internet.<p>When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior?<p>I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage?<p>If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020354\">https://news.ycombinator.com/item?id=51020354</a></p>\n<p>Points: 354</p>\n<p># Comments: 248</p>",
+    "published": "2026-12-23T08:57:45",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-    "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-    "summary": "<p>Article URL: <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000839\">https://news.ycombinator.com/item?id=51000839</a></p>\n<p>Points: 1025</p>\n<p># Comments: 506</p>",
-    "published": "2026-12-22T02:18:16",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "link": "https://news.ycombinator.com/item?id=51019938",
+    "summary": "<p>Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.<p>I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019938\">https://news.ycombinator.com/item?id=51019938</a></p>\n<p>Points: 1119</p>\n<p># Comments: 442</p>",
+    "published": "2026-12-23T08:07:08",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Kimi K3.2 Flash",
-    "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-    "summary": "<p>Article URL: <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000756\">https://news.ycombinator.com/item?id=51000756</a></p>\n<p>Points: 817</p>\n<p># Comments: 153</p>",
-    "published": "2026-12-22T02:10:43",
+    "title": "Microsoft's 1.4B Buildings",
+    "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "summary": "<p>Article URL: <a href=\"https://tech.marksblogg.com/ms-buildings-2026-11.html\">https://tech.marksblogg.com/ms-buildings-2026-11.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019777\">https://news.ycombinator.com/item?id=51019777</a></p>\n<p>Points: 149</p>\n<p># Comments: 25</p>",
+    "published": "2026-12-23T07:44:01",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "summary": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/21/claude-5-6/\">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999634\">https://news.ycombinator.com/item?id=50999634</a></p>\n<p>Points: 637</p>\n<p># Comments: 97</p>",
-    "published": "2026-12-22T00:09:39",
+    "title": "Baldur's Gate II",
+    "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "summary": "<p>Article URL: <a href=\"https://www.filfre.net/2026/12/baldurs-gate-ii/\">https://www.filfre.net/2026/12/baldurs-gate-ii/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019482\">https://news.ycombinator.com/item?id=51019482</a></p>\n<p>Points: 225</p>\n<p># Comments: 92</p>",
+    "published": "2026-12-23T07:10:24",
     "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+    "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+    "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+    "published": "2026-12-23T01:11:17",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+    "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+    "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+    "published": "2026-12-22T21:00:05",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "The Chaos of Amazon Is Staring Right at Us",
+    "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+    "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
+    "published": "2026-12-22T20:01:47",
+    "source": "NYT > Technology"
   },
   {
     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
@@ -308,13 +357,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-    "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-    "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
-    "published": "2026-12-17T02:54:58",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
     "link": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
     "summary": "The planned facilities are the latest milestones in a long-running effort to move more semiconductor manufacturing into the United States.",
@@ -322,45 +364,10 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-    "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
-    "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
-    "published": "2026-12-16T21:10:09",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
     "link": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
     "summary": "Under the company’s agreement with states in August, U.S. teenagers will now receive reminders to take breaks from scrolling.",
     "published": "2026-12-16T20:57:23",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
-    "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
-    "summary": "Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
-    "published": "2026-12-16T18:34:08",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "How to Protect Your Private Information From Hackers",
-    "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
-    "summary": "You can’t prevent data breaches, but you can try to limit your exposure.",
-    "published": "2026-12-16T16:11:03",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "How Hackers Are Stealing Your Deepest Secrets",
-    "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-    "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-    "published": "2026-12-16T14:15:31",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
-    "link": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
-    "summary": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
-    "published": "2026-12-15T17:23:10",
     "source": "NYT > Technology"
   }
 ]
