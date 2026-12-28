@@ -1,5 +1,173 @@
 [
   {
+    "title": "The current president of MIT faked her cancer research",
+    "link": "https://twitter.com/friknjoebravo77/status/2137209652924629044",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/friknjoebravo77/status/2137209652924629044\">https://twitter.com/friknjoebravo77/status/2137209652924629044</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092698\">https://news.ycombinator.com/item?id=51092698</a></p>\n<p>Points: 13</p>\n<p># Comments: 3</p>",
+    "published": "2026-12-28T19:19:43",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Why is everyone excited to be unemployed?",
+    "link": "https://foal.neocities.org/post/llm_programming",
+    "summary": "<p>Article URL: <a href=\"https://foal.neocities.org/post/llm_programming\">https://foal.neocities.org/post/llm_programming</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092087\">https://news.ycombinator.com/item?id=51092087</a></p>\n<p>Points: 29</p>\n<p># Comments: 5</p>",
+    "published": "2026-12-28T18:39:27",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+    "link": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+    "summary": "<p>Article URL: <a href=\"https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z\">https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091911\">https://news.ycombinator.com/item?id=51091911</a></p>\n<p>Points: 16</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-28T18:28:15",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+    "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+    "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
+    "published": "2026-12-28T18:18:04",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+    "link": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+    "summary": "<p>Article URL: <a href=\"https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/\">https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091554\">https://news.ycombinator.com/item?id=51091554</a></p>\n<p>Points: 19</p>\n<p># Comments: 2</p>",
+    "published": "2026-12-28T18:07:30",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091536\">https://news.ycombinator.com/item?id=51091536</a></p>\n<p>Points: 53</p>\n<p># Comments: 10</p>",
+    "published": "2026-12-28T18:06:20",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
+    "link": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+    "summary": "The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”",
+    "published": "2026-12-28T17:08:17",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "File descriptors with strings attached",
+    "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+    "summary": "<p>Article URL: <a href=\"https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/\">https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090522\">https://news.ycombinator.com/item?id=51090522</a></p>\n<p>Points: 22</p>\n<p># Comments: 1</p>",
+    "published": "2026-12-28T17:03:47",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Major breach of Ansible's official registry",
+    "link": "https://lava.security/blog/ansible-galaxy-compromise",
+    "summary": "<p>Article URL: <a href=\"https://lava.security/blog/ansible-galaxy-compromise\">https://lava.security/blog/ansible-galaxy-compromise</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090466\">https://news.ycombinator.com/item?id=51090466</a></p>\n<p>Points: 197</p>\n<p># Comments: 53</p>",
+    "published": "2026-12-28T17:00:54",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Claymation with Three.js",
+    "link": "https://github.com/fournarin/claymation",
+    "summary": "<p>Article URL: <a href=\"https://github.com/fournarin/claymation\">https://github.com/fournarin/claymation</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090336\">https://news.ycombinator.com/item?id=51090336</a></p>\n<p>Points: 320</p>\n<p># Comments: 70</p>",
+    "published": "2026-12-28T16:52:49",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Geoffrey Hinton wants open weights banned",
+    "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "summary": "<p>Article URL: <a href=\"https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\">https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090253\">https://news.ycombinator.com/item?id=51090253</a></p>\n<p>Points: 132</p>\n<p># Comments: 205</p>",
+    "published": "2026-12-28T16:47:41",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "QBasically",
+    "link": "https://www.qbasically.com/",
+    "summary": "<p>Article URL: <a href=\"https://www.qbasically.com/\">https://www.qbasically.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089265\">https://news.ycombinator.com/item?id=51089265</a></p>\n<p>Points: 122</p>\n<p># Comments: 50</p>",
+    "published": "2026-12-28T15:40:59",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "OpenSSH 10.7",
+    "link": "https://www.openssh.org/releasenotes.html",
+    "summary": "<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 414</p>\n<p># Comments: 99</p>",
+    "published": "2026-12-28T13:41:43",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "summary": "<p><a href=\"https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086990\">https://news.ycombinator.com/item?id=51086990</a></p>\n<p>Points: 212</p>\n<p># Comments: 33</p>",
+    "published": "2026-12-28T13:07:00",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "FastAPI now supports MCP (powered by FastMCP)",
+    "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "summary": "<p>Article URL: <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086720\">https://news.ycombinator.com/item?id=51086720</a></p>\n<p>Points: 142</p>\n<p># Comments: 39</p>",
+    "published": "2026-12-28T12:43:26",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "SomebodyGPT – Humans Replace AI",
+    "link": "https://somebodygpt.com/",
+    "summary": "<p>Article URL: <a href=\"https://somebodygpt.com/\">https://somebodygpt.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086663\">https://news.ycombinator.com/item?id=51086663</a></p>\n<p>Points: 350</p>\n<p># Comments: 161</p>",
+    "published": "2026-12-28T12:39:41",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/centendwiz/status/2137249654743941211\">https://twitter.com/centendwiz/status/2137249654743941211</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086611\">https://news.ycombinator.com/item?id=51086611</a></p>\n<p>Points: 1347</p>\n<p># Comments: 435</p>",
+    "published": "2026-12-28T12:36:17",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "summary": "<p>Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/12/261220203223.htm\">https://www.sciencedaily.com/releases/2026/12/261220203223.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085572\">https://news.ycombinator.com/item?id=51085572</a></p>\n<p>Points: 333</p>\n<p># Comments: 98</p>",
+    "published": "2026-12-28T11:09:37",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+    "link": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+    "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.",
+    "published": "2026-12-28T10:02:31",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "NetHack 5.0.1",
+    "link": "https://www.nethack.org/common/index.html",
+    "summary": "<p>Article URL: <a href=\"https://www.nethack.org/common/index.html\">https://www.nethack.org/common/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084462\">https://news.ycombinator.com/item?id=51084462</a></p>\n<p>Points: 186</p>\n<p># Comments: 58</p>",
+    "published": "2026-12-28T09:21:31",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Joining Thinking Machines",
+    "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "summary": "<p>Article URL: <a href=\"https://www.andyrdt.com/posts/joining-thinking-machines\">https://www.andyrdt.com/posts/joining-thinking-machines</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084032\">https://news.ycombinator.com/item?id=51084032</a></p>\n<p>Points: 173</p>\n<p># Comments: 62</p>",
+    "published": "2026-12-28T08:42:48",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Playing chess with Astra and Fable",
+    "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "summary": "<p>Article URL: <a href=\"https://alexandershov.github.io/playing-chess-with-astra-and-fable/\">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083908\">https://news.ycombinator.com/item?id=51083908</a></p>\n<p>Points: 139</p>\n<p># Comments: 74</p>",
+    "published": "2026-12-28T08:31:20",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "US launches airstrikes on Cuba",
+    "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "summary": "<p><a href=\"https://www.reuters.com/live/live-trump-says-us-has-launched-military-strike-against-cuba-2026-12-28/\" rel=\"nofollow\">https://www.reuters.com/live/live-trump-says-us-has-launched...</a><p><a href=\"https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\" rel=\"nofollow\">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike...</a><p><a href=\"https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk\" rel=\"nofollow\">https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083354\">https://news.ycombinator.com/item?id=51083354</a></p>\n<p>Points: 559</p>\n<p># Comments: 1545</p>",
+    "published": "2026-12-28T07:39:31",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+    "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+    "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
+    "published": "2026-12-27T16:40:22",
+    "source": "NYT > Technology"
+  },
+  {
     "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
     "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
     "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
@@ -25,13 +193,6 @@
     "link": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
     "summary": "“You shouldn’t overbeat scrambled eggs.”",
     "published": "2026-12-25T11:00:16",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
-    "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-    "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-    "published": "2026-12-24T17:40:31",
     "source": "NYT > Technology"
   },
   {
@@ -91,13 +252,6 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-    "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-    "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-    "published": "2026-12-21T19:31:59",
-    "source": "NYT > Technology"
-  },
-  {
     "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
     "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
     "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
@@ -123,20 +277,6 @@
     "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
     "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
     "published": "2026-12-21T10:00:38",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "2026: The Most Surprising Year Ever in Tech",
-    "link": "https://www.nytimes.com/2026/12/18/podcasts/hardfork-lutnick-year-in-tech.html",
-    "summary": "“This time last year, the Riemann theorem was merely a hypothesis.”",
-    "published": "2026-12-18T11:00:19",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Stocks Rally After Weeks of Steep Losses",
-    "link": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-    "summary": "The rebound comes as the S&amp;P 500 index was on the verge of erasing all of its gains for 2026.",
-    "published": "2026-12-17T21:13:52",
     "source": "NYT > Technology"
   }
 ]
