@@ -1,23 +1,170 @@
 [
   {
-    "title": "The current president of MIT faked her cancer research",
-    "link": "https://twitter.com/friknjoebravo77/status/2137209652924629044",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/friknjoebravo77/status/2137209652924629044\">https://twitter.com/friknjoebravo77/status/2137209652924629044</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092698\">https://news.ycombinator.com/item?id=51092698</a></p>\n<p>Points: 13</p>\n<p># Comments: 3</p>",
-    "published": "2026-12-28T19:19:43",
+    "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+    "published": "2026-12-29T16:48:41",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Photography: An Obituary",
+    "link": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+    "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly, says Jason Farago: They are fueling the greatest rupture of our visual culture in 200 years.",
+    "published": "2026-12-29T16:28:44",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+    "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+    "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+    "published": "2026-12-29T16:27:25",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "link": "https://github.com/simeronAI/marlin",
+    "summary": "<p>Article URL: <a href=\"https://github.com/simeronAI/marlin\">https://github.com/simeronAI/marlin</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51105330\">https://news.ycombinator.com/item?id=51105330</a></p>\n<p>Points: 71</p>\n<p># Comments: 17</p>",
+    "published": "2026-12-29T15:45:09",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Why is everyone excited to be unemployed?",
-    "link": "https://foal.neocities.org/post/llm_programming",
-    "summary": "<p>Article URL: <a href=\"https://foal.neocities.org/post/llm_programming\">https://foal.neocities.org/post/llm_programming</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092087\">https://news.ycombinator.com/item?id=51092087</a></p>\n<p>Points: 29</p>\n<p># Comments: 5</p>",
-    "published": "2026-12-28T18:39:27",
+    "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+    "link": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+    "summary": "<p>Article URL: <a href=\"https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/\">https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104987\">https://news.ycombinator.com/item?id=51104987</a></p>\n<p>Points: 35</p>\n<p># Comments: 23</p>",
+    "published": "2026-12-29T15:23:27",
     "source": "Hacker News: Front Page"
   },
   {
-    "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
-    "link": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
-    "summary": "<p>Article URL: <a href=\"https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z\">https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091911\">https://news.ycombinator.com/item?id=51091911</a></p>\n<p>Points: 16</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-28T18:28:15",
+    "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+    "summary": "<p>Article URL: <a href=\"https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html\">https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104927\">https://news.ycombinator.com/item?id=51104927</a></p>\n<p>Points: 90</p>\n<p># Comments: 65</p>",
+    "published": "2026-12-29T15:20:13",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/\">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104907\">https://news.ycombinator.com/item?id=51104907</a></p>\n<p>Points: 52</p>\n<p># Comments: 6</p>",
+    "published": "2026-12-29T15:18:47",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "link": "https://kantiai.com/",
+    "summary": "<p>Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.)<p>The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output.<p>You can try both models on our website (processes the audio on your own device, no telemetry).<p>This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days!<p>We'd love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead!<p>Github: <a href=\"https://github.com/kantiai/kanti-tts\" rel=\"nofollow\">https://github.com/kantiai/kanti-tts</a>\nHugging Face: <a href=\"https://huggingface.co/kantiml/kanti-tiny\" rel=\"nofollow\">https://huggingface.co/kantiml/kanti-tiny</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104266\">https://news.ycombinator.com/item?id=51104266</a></p>\n<p>Points: 86</p>\n<p># Comments: 42</p>",
+    "published": "2026-12-29T14:34:56",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "summary": "<p>Article URL: <a href=\"https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html\">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104263\">https://news.ycombinator.com/item?id=51104263</a></p>\n<p>Points: 47</p>\n<p># Comments: 10</p>",
+    "published": "2026-12-29T14:34:50",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+    "link": "https://news.ycombinator.com/item?id=51104172",
+    "summary": "<p>with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others.<p>One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify<p>This ofc is illegal (and unethical) and a risk, one can get sued, banned, it takes effort & has friction, only some have access, sharing is strictly prohibited - but reminds me of limewire days too - if this is feasible, I wouldnt be shocked seeing people passing that around with friends, like bootlegged movies / games were back in the day.<p>What do you think about this?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104172\">https://news.ycombinator.com/item?id=51104172</a></p>\n<p>Points: 30</p>\n<p># Comments: 34</p>",
+    "published": "2026-12-29T14:28:09",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "summary": "<p>Article URL: <a href=\"https://twitter.com/dennisivy11/status/2137618379943084101\">https://twitter.com/dennisivy11/status/2137618379943084101</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104148\">https://news.ycombinator.com/item?id=51104148</a></p>\n<p>Points: 276</p>\n<p># Comments: 117</p>",
+    "published": "2026-12-29T14:26:54",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "summary": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104011\">https://news.ycombinator.com/item?id=51104011</a></p>\n<p>Points: 640</p>\n<p># Comments: 361</p>",
+    "published": "2026-12-29T14:16:35",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "link": "https://github.com/constantterm/gln",
+    "summary": "<p>Article URL: <a href=\"https://github.com/constantterm/gln\">https://github.com/constantterm/gln</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102377\">https://news.ycombinator.com/item?id=51102377</a></p>\n<p>Points: 133</p>\n<p># Comments: 97</p>",
+    "published": "2026-12-29T11:58:22",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "summary": "<p>Article URL: <a href=\"https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102198\">https://news.ycombinator.com/item?id=51102198</a></p>\n<p>Points: 468</p>\n<p># Comments: 246</p>",
+    "published": "2026-12-29T11:37:46",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "summary": "<p>Article URL: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101985\">https://news.ycombinator.com/item?id=51101985</a></p>\n<p>Points: 391</p>\n<p># Comments: 148</p>",
+    "published": "2026-12-29T11:12:53",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Times the US military tried to shoot down the planet Venus",
+    "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "summary": "<p>Article URL: <a href=\"https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html\">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101836\">https://news.ycombinator.com/item?id=51101836</a></p>\n<p>Points: 203</p>\n<p># Comments: 47</p>",
+    "published": "2026-12-29T10:54:19",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
+    "link": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+    "summary": "The Theranos founder, seeking to have her fraud conviction thrown out, says prosecutors hid evidence. A judge takes up next steps on Tuesday.",
+    "published": "2026-12-29T10:01:50",
+    "source": "NYT > Technology"
+  },
+  {
+    "title": "Gratitude in the Time of Private Equity",
+    "link": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+    "summary": "<p>Article URL: <a href=\"https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/\">https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51098599\">https://news.ycombinator.com/item?id=51098599</a></p>\n<p>Points: 179</p>\n<p># Comments: 78</p>",
+    "published": "2026-12-29T03:48:08",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "OpenRouter for Uncensored Models",
+    "link": "https://openuncensored.com",
+    "summary": "<p>Article URL: <a href=\"https://openuncensored.com\">https://openuncensored.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097527\">https://news.ycombinator.com/item?id=51097527</a></p>\n<p>Points: 590</p>\n<p># Comments: 197</p>",
+    "published": "2026-12-29T01:30:04",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Removing a fraud prevention test from Claude",
+    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "summary": "<p>Article URL: <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097445\">https://news.ycombinator.com/item?id=51097445</a></p>\n<p>Points: 995</p>\n<p># Comments: 694</p>",
+    "published": "2026-12-29T01:18:53",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Humane",
+    "link": "https://www.yanirnulman.com/humane",
+    "summary": "<p>Article URL: <a href=\"https://www.yanirnulman.com/humane\">https://www.yanirnulman.com/humane</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097400\">https://news.ycombinator.com/item?id=51097400</a></p>\n<p>Points: 310</p>\n<p># Comments: 118</p>",
+    "published": "2026-12-29T01:13:50",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+    "link": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+    "summary": "<p>Article URL: <a href=\"https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/\">https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097277\">https://news.ycombinator.com/item?id=51097277</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+    "published": "2026-12-29T00:58:12",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "summary": "<p>Article URL: <a href=\"https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm\">https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51095312\">https://news.ycombinator.com/item?id=51095312</a></p>\n<p>Points: 329</p>\n<p># Comments: 64</p>",
+    "published": "2026-12-28T22:13:22",
+    "source": "Hacker News: Front Page"
+  },
+  {
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "summary": "<p>Article URL: <a href=\"https://github.com/LayoutXML/Umber-Finch-check\">https://github.com/LayoutXML/Umber-Finch-check</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093851\">https://news.ycombinator.com/item?id=51093851</a></p>\n<p>Points: 1088</p>\n<p># Comments: 365</p>",
+    "published": "2026-12-28T20:36:56",
     "source": "Hacker News: Front Page"
   },
   {
@@ -28,137 +175,11 @@
     "source": "NYT > Technology"
   },
   {
-    "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
-    "link": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
-    "summary": "<p>Article URL: <a href=\"https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/\">https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091554\">https://news.ycombinator.com/item?id=51091554</a></p>\n<p>Points: 19</p>\n<p># Comments: 2</p>",
-    "published": "2026-12-28T18:07:30",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
-    "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091536\">https://news.ycombinator.com/item?id=51091536</a></p>\n<p>Points: 53</p>\n<p># Comments: 10</p>",
-    "published": "2026-12-28T18:06:20",
-    "source": "Hacker News: Front Page"
-  },
-  {
     "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
     "link": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
     "summary": "The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”",
     "published": "2026-12-28T17:08:17",
     "source": "NYT > Technology"
-  },
-  {
-    "title": "File descriptors with strings attached",
-    "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-    "summary": "<p>Article URL: <a href=\"https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/\">https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090522\">https://news.ycombinator.com/item?id=51090522</a></p>\n<p>Points: 22</p>\n<p># Comments: 1</p>",
-    "published": "2026-12-28T17:03:47",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Major breach of Ansible's official registry",
-    "link": "https://lava.security/blog/ansible-galaxy-compromise",
-    "summary": "<p>Article URL: <a href=\"https://lava.security/blog/ansible-galaxy-compromise\">https://lava.security/blog/ansible-galaxy-compromise</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090466\">https://news.ycombinator.com/item?id=51090466</a></p>\n<p>Points: 197</p>\n<p># Comments: 53</p>",
-    "published": "2026-12-28T17:00:54",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Claymation with Three.js",
-    "link": "https://github.com/fournarin/claymation",
-    "summary": "<p>Article URL: <a href=\"https://github.com/fournarin/claymation\">https://github.com/fournarin/claymation</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090336\">https://news.ycombinator.com/item?id=51090336</a></p>\n<p>Points: 320</p>\n<p># Comments: 70</p>",
-    "published": "2026-12-28T16:52:49",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Geoffrey Hinton wants open weights banned",
-    "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-    "summary": "<p>Article URL: <a href=\"https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\">https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090253\">https://news.ycombinator.com/item?id=51090253</a></p>\n<p>Points: 132</p>\n<p># Comments: 205</p>",
-    "published": "2026-12-28T16:47:41",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "QBasically",
-    "link": "https://www.qbasically.com/",
-    "summary": "<p>Article URL: <a href=\"https://www.qbasically.com/\">https://www.qbasically.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089265\">https://news.ycombinator.com/item?id=51089265</a></p>\n<p>Points: 122</p>\n<p># Comments: 50</p>",
-    "published": "2026-12-28T15:40:59",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "OpenSSH 10.7",
-    "link": "https://www.openssh.org/releasenotes.html",
-    "summary": "<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 414</p>\n<p># Comments: 99</p>",
-    "published": "2026-12-28T13:41:43",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-    "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-    "summary": "<p><a href=\"https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086990\">https://news.ycombinator.com/item?id=51086990</a></p>\n<p>Points: 212</p>\n<p># Comments: 33</p>",
-    "published": "2026-12-28T13:07:00",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "FastAPI now supports MCP (powered by FastMCP)",
-    "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-    "summary": "<p>Article URL: <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086720\">https://news.ycombinator.com/item?id=51086720</a></p>\n<p>Points: 142</p>\n<p># Comments: 39</p>",
-    "published": "2026-12-28T12:43:26",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "SomebodyGPT – Humans Replace AI",
-    "link": "https://somebodygpt.com/",
-    "summary": "<p>Article URL: <a href=\"https://somebodygpt.com/\">https://somebodygpt.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086663\">https://news.ycombinator.com/item?id=51086663</a></p>\n<p>Points: 350</p>\n<p># Comments: 161</p>",
-    "published": "2026-12-28T12:39:41",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Anthropic is stealing researchers' work and banning their accounts?",
-    "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "summary": "<p>Article URL: <a href=\"https://twitter.com/centendwiz/status/2137249654743941211\">https://twitter.com/centendwiz/status/2137249654743941211</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086611\">https://news.ycombinator.com/item?id=51086611</a></p>\n<p>Points: 1347</p>\n<p># Comments: 435</p>",
-    "published": "2026-12-28T12:36:17",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-    "summary": "<p>Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/12/261220203223.htm\">https://www.sciencedaily.com/releases/2026/12/261220203223.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085572\">https://news.ycombinator.com/item?id=51085572</a></p>\n<p>Points: 333</p>\n<p># Comments: 98</p>",
-    "published": "2026-12-28T11:09:37",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "A.I. Images Have Destroyed the Social Institution of Photography",
-    "link": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
-    "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.",
-    "published": "2026-12-28T10:02:31",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "NetHack 5.0.1",
-    "link": "https://www.nethack.org/common/index.html",
-    "summary": "<p>Article URL: <a href=\"https://www.nethack.org/common/index.html\">https://www.nethack.org/common/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084462\">https://news.ycombinator.com/item?id=51084462</a></p>\n<p>Points: 186</p>\n<p># Comments: 58</p>",
-    "published": "2026-12-28T09:21:31",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Joining Thinking Machines",
-    "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
-    "summary": "<p>Article URL: <a href=\"https://www.andyrdt.com/posts/joining-thinking-machines\">https://www.andyrdt.com/posts/joining-thinking-machines</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084032\">https://news.ycombinator.com/item?id=51084032</a></p>\n<p>Points: 173</p>\n<p># Comments: 62</p>",
-    "published": "2026-12-28T08:42:48",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "Playing chess with Astra and Fable",
-    "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-    "summary": "<p>Article URL: <a href=\"https://alexandershov.github.io/playing-chess-with-astra-and-fable/\">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083908\">https://news.ycombinator.com/item?id=51083908</a></p>\n<p>Points: 139</p>\n<p># Comments: 74</p>",
-    "published": "2026-12-28T08:31:20",
-    "source": "Hacker News: Front Page"
-  },
-  {
-    "title": "US launches airstrikes on Cuba",
-    "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-    "summary": "<p><a href=\"https://www.reuters.com/live/live-trump-says-us-has-launched-military-strike-against-cuba-2026-12-28/\" rel=\"nofollow\">https://www.reuters.com/live/live-trump-says-us-has-launched...</a><p><a href=\"https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\" rel=\"nofollow\">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike...</a><p><a href=\"https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk\" rel=\"nofollow\">https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083354\">https://news.ycombinator.com/item?id=51083354</a></p>\n<p>Points: 559</p>\n<p># Comments: 1545</p>",
-    "published": "2026-12-28T07:39:31",
-    "source": "Hacker News: Front Page"
   },
   {
     "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
@@ -178,7 +199,7 @@
     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
     "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
     "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-    "published": "2026-12-26T15:31:45",
+    "published": "2026-12-26T15:31:46",
     "source": "NYT > Technology"
   },
   {
@@ -256,27 +277,6 @@
     "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
     "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
     "published": "2026-12-21T18:47:32",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-    "link": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-    "summary": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
-    "published": "2026-12-21T16:37:33",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-    "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-    "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-    "published": "2026-12-21T16:06:33",
-    "source": "NYT > Technology"
-  },
-  {
-    "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-    "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-    "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-    "published": "2026-12-21T10:00:38",
     "source": "NYT > Technology"
   }
 ]
